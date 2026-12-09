@@ -2,8 +2,13 @@ name: Boxoffice Daily
 
 on:
   schedule:
-    - cron: "0 */2 * * *"     # every 2 hours (adjust)
+    - cron: "0 */2 * * *"     # every 2 hours
   workflow_dispatch:
+
+# Serialize ALL tracker workflows so they never race on push
+concurrency:
+  group: nepal-tracker-main
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -13,18 +18,46 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # full history → reliable rebase
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
-      - name: Run boxoffice tracker (today + cutoff)
+      - name: Run boxoffice tracker
         run: python tracker.py --mode boxoffice
 
-      - name: Commit & push
+      - name: Commit & push (rebase + retry)
         run: |
-          git config user.name  "github-actions"
-          git config user.email "actions@github.com"
+          set -e
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
           git add "Nepal Boxoffice/"
-          git diff --staged --quiet || git commit -m "Boxoffice update $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          if git diff --staged --quiet; then
+            echo "::notice::No changes to commit"
+            exit 0
+          fi
+
+          git commit -m "boxoffice: update $(date -u +%Y-%m-%dT%H:%MZ)"
+
+          for i in 1 2 3 4 5; do
+            echo "→ Attempt $i/5: fetch + rebase + push"
+            if ! git fetch origin main; then
+              echo "fetch failed, retrying in $((i*3))s"; sleep $((i*3)); continue
+            fi
+            if ! git rebase origin/main; then
+              echo "::error::Rebase conflict — aborting"
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "✅ Push succeeded on attempt $i"
+              exit 0
+            fi
+            echo "push rejected, retrying in $((i*3))s..."
+            sleep $((i*3))
+          done
+          echo "::error::Push failed after 5 attempts"
+          exit 1
