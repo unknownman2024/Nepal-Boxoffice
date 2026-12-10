@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "mode": "boxoffice",
-  "lastUpdated": "06:06 AM, 10 December 2026",
+  "lastUpdated": "07:06 AM, 10 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -87,11 +87,11 @@
       "date": "2026-12-10",
       "time": "09:15",
       "seats": 169,
-      "sold": 14,
+      "sold": 16,
       "reserved": 22,
-      "available": 133,
-      "gross": 7500,
-      "occupancy_percent": 21.3
+      "available": 131,
+      "gross": 7900,
+      "occupancy_percent": 22.49
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -107,6 +107,21 @@
       "available": 238,
       "gross": 6250,
       "occupancy_percent": 9.51
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "30587:ck-cinemas",
+      "venue": "ck-cinemas",
+      "theatre": "Ck Cinemas - Audi 1",
+      "date": "2026-12-10",
+      "time": "10:30",
+      "seats": 216,
+      "sold": 2,
+      "reserved": 0,
+      "available": 214,
+      "gross": 400,
+      "occupancy_percent": 0.93
     },
     {
       "movie_id": "M7otmKXTXWw2yvwXa9qNWv",
@@ -184,6 +199,21 @@
       "occupancy_percent": 7.74
     },
     {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "263635:bamel-cinemas",
+      "venue": "bamel-cinemas",
+      "theatre": "Bamel Cinemas - Audi 1",
+      "date": "2026-12-10",
+      "time": "10:15",
+      "seats": 137,
+      "sold": 0,
+      "reserved": 0,
+      "available": 137,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
       "movie_name": "Ramayana: Rise of Legend",
       "show_id": "shw_YtOcLJbQyShaRVhWdcYpen:big-movies-updated",
@@ -242,6 +272,21 @@
       "available": 93,
       "gross": 1100,
       "occupancy_percent": 5.1
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "31849:one-cinemas-kalimati",
+      "venue": "one-cinemas-kalimati",
+      "theatre": "One Cinemas Kalimati - Audi 1",
+      "date": "2026-12-10",
+      "time": "10:00",
+      "seats": 151,
+      "sold": 15,
+      "reserved": 0,
+      "available": 136,
+      "gross": 3750,
+      "occupancy_percent": 9.93
     }
   ]
 }

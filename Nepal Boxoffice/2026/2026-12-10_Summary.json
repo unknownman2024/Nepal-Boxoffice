@@ -48,11 +48,11 @@
   {
     "movie_id": "CvpQoijWN24eJFivFzCkRd",
     "movie_name": "Eetha",
-    "total_shows": 5,
-    "seats": 947,
-    "sold": 20,
+    "total_shows": 6,
+    "seats": 1163,
+    "sold": 24,
     "reserved": 47,
-    "available": 880,
+    "available": 1092,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -70,9 +70,19 @@
         "venue": "cdc-cinemas",
         "total_shows": 1,
         "seats": 169,
-        "sold": 14,
+        "sold": 16,
         "reserved": 22,
-        "available": 133,
+        "available": 131,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ck-cinemas",
+        "total_shows": 1,
+        "seats": 216,
+        "sold": 2,
+        "reserved": 0,
+        "available": 214,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -134,14 +144,24 @@
   {
     "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
     "movie_name": "Maatrubhumi: May War Rest in Peace",
-    "total_shows": 4,
-    "seats": 845,
+    "total_shows": 5,
+    "seats": 982,
     "sold": 4,
     "reserved": 34,
-    "available": 807,
+    "available": 944,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "bamel-cinemas",
+        "total_shows": 1,
+        "seats": 137,
+        "sold": 0,
+        "reserved": 0,
+        "available": 137,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "big-movies-updated",
         "total_shows": 1,
@@ -220,11 +240,11 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 2,
-    "seats": 290,
-    "sold": 10,
+    "total_shows": 3,
+    "seats": 441,
+    "sold": 25,
     "reserved": 0,
-    "available": 280,
+    "available": 416,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -235,6 +255,16 @@
         "sold": 5,
         "reserved": 0,
         "available": 187,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-kalimati",
+        "total_shows": 1,
+        "seats": 151,
+        "sold": 15,
+        "reserved": 0,
+        "available": 136,
         "housefull": 0,
         "fastfilling": 0
       },
