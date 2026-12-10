@@ -1,6 +1,37 @@
 {
   "date": "2026-12-11",
   "mode": "boxoffice",
-  "lastUpdated": "03:16 AM, 11 December 2026",
-  "shows": []
+  "lastUpdated": "04:16 AM, 11 December 2026",
+  "shows": [
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "150645:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Theatre",
+      "date": "2026-12-11",
+      "time": "07:30",
+      "seats": 169,
+      "sold": 0,
+      "reserved": 16,
+      "available": 153,
+      "gross": 3200,
+      "occupancy_percent": 9.47
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "c834cc86-d5be-42c6-bcec-fcdc13625386:ini-cinemas-nb-center",
+      "venue": "ini-cinemas-nb-center",
+      "theatre": "iNi NB Center - Audi - 1 DTS: X",
+      "date": "2026-12-11",
+      "time": "07:45",
+      "seats": 177,
+      "sold": 3,
+      "reserved": 0,
+      "available": 174,
+      "gross": 690,
+      "occupancy_percent": 1.69
+    }
+  ]
 }
