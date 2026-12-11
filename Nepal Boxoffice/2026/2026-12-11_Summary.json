@@ -38,8 +38,8 @@
     "total_shows": 3,
     "seats": 648,
     "sold": 20,
-    "reserved": 0,
-    "available": 628,
+    "reserved": 6,
+    "available": 622,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -68,8 +68,8 @@
         "total_shows": 1,
         "seats": 251,
         "sold": 13,
-        "reserved": 0,
-        "available": 238,
+        "reserved": 6,
+        "available": 232,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -78,11 +78,11 @@
   {
     "movie_id": "CvpQoijWN24eJFivFzCkRd",
     "movie_name": "Eetha",
-    "total_shows": 6,
-    "seats": 1112,
-    "sold": 25,
-    "reserved": 36,
-    "available": 1051,
+    "total_shows": 8,
+    "seats": 1566,
+    "sold": 37,
+    "reserved": 53,
+    "available": 1476,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -91,18 +91,18 @@
         "total_shows": 1,
         "seats": 349,
         "sold": 7,
-        "reserved": 26,
-        "available": 316,
+        "reserved": 25,
+        "available": 317,
         "housefull": 0,
         "fastfilling": 0
       },
       {
         "venue": "cdc-cinemas",
-        "total_shows": 1,
-        "seats": 60,
-        "sold": 0,
-        "reserved": 10,
-        "available": 50,
+        "total_shows": 2,
+        "seats": 229,
+        "sold": 1,
+        "reserved": 28,
+        "available": 200,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -117,12 +117,22 @@
         "fastfilling": 0
       },
       {
+        "venue": "kirtipur-cineplex",
+        "total_shows": 1,
+        "seats": 285,
+        "sold": 3,
+        "reserved": 0,
+        "available": 282,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "one-cinemas-new-baneshwor",
         "total_shows": 1,
         "seats": 208,
-        "sold": 12,
+        "sold": 16,
         "reserved": 0,
-        "available": 196,
+        "available": 192,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -130,9 +140,9 @@
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
         "seats": 256,
-        "sold": 6,
+        "sold": 8,
         "reserved": 0,
-        "available": 250,
+        "available": 248,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -140,9 +150,9 @@
         "venue": "ranjana-cineplex",
         "total_shows": 1,
         "seats": 164,
-        "sold": 0,
+        "sold": 2,
         "reserved": 0,
-        "available": 164,
+        "available": 162,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -227,11 +237,11 @@
   {
     "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
     "movie_name": "Maatrubhumi: May War Rest in Peace",
-    "total_shows": 11,
-    "seats": 1952,
-    "sold": 16,
+    "total_shows": 12,
+    "seats": 2003,
+    "sold": 18,
     "reserved": 81,
-    "available": 1855,
+    "available": 1904,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -269,9 +279,9 @@
         "venue": "friends-cinemas-bg-mall",
         "total_shows": 1,
         "seats": 180,
-        "sold": 0,
+        "sold": 2,
         "reserved": 0,
-        "available": 180,
+        "available": 178,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -326,6 +336,16 @@
         "fastfilling": 0
       },
       {
+        "venue": "qfx-durbar",
+        "total_shows": 1,
+        "seats": 51,
+        "sold": 0,
+        "reserved": 0,
+        "available": 51,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
         "seats": 250,
@@ -352,9 +372,9 @@
     "movie_name": "Ramayana: Rise of Legend",
     "total_shows": 2,
     "seats": 527,
-    "sold": 9,
+    "sold": 10,
     "reserved": 21,
-    "available": 497,
+    "available": 496,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -362,9 +382,9 @@
         "venue": "big-movies-updated",
         "total_shows": 1,
         "seats": 271,
-        "sold": 5,
+        "sold": 6,
         "reserved": 21,
-        "available": 245,
+        "available": 244,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -383,14 +403,24 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 2,
-    "seats": 286,
-    "sold": 8,
+    "total_shows": 3,
+    "seats": 499,
+    "sold": 13,
     "reserved": 0,
-    "available": 278,
+    "available": 486,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "friends-cinema-butwal-royal-cine-hub",
+        "total_shows": 1,
+        "seats": 213,
+        "sold": 5,
+        "reserved": 0,
+        "available": 208,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "friends-cinemas-illam",
         "total_shows": 1,
@@ -418,9 +448,9 @@
     "movie_name": "Tunnel 26",
     "total_shows": 8,
     "seats": 1643,
-    "sold": 18,
+    "sold": 20,
     "reserved": 60,
-    "available": 1565,
+    "available": 1563,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -468,9 +498,9 @@
         "venue": "ini-lotse-ktm",
         "total_shows": 1,
         "seats": 240,
-        "sold": 0,
+        "sold": 2,
         "reserved": 60,
-        "available": 180,
+        "available": 178,
         "housefull": 0,
         "fastfilling": 0
       },
