@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "mode": "advance",
-  "lastUpdated": "02:10 AM, 12 December 2026",
+  "lastUpdated": "02:48 AM, 12 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -1485,10 +1485,10 @@
       "time": "14:45",
       "seats": 126,
       "sold": 0,
-      "reserved": 4,
-      "available": 122,
-      "gross": 1600,
-      "occupancy_percent": 3.17
+      "reserved": 0,
+      "available": 126,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2560,17 +2560,15 @@
       "movie_name": "Tunnel 26",
       "show_id": "208116:pokhara-cineplex",
       "venue": "pokhara-cineplex",
-      "theatre": null,
+      "theatre": "QFX Cinemas Trade Mall - AUDI 1",
       "date": "2026-12-13",
-      "time": null,
-      "seats": 0,
+      "time": "19:45",
+      "seats": 359,
       "sold": 0,
       "reserved": 0,
-      "available": 0,
+      "available": 359,
       "gross": 0,
-      "occupancy_percent": 0,
-      "error": "Invalid JSON from https://khalti.com/api/v5/movie-info/get-show-info/: Expecting value: line 1 column 1 (char 0)",
-      "skipped": true
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
