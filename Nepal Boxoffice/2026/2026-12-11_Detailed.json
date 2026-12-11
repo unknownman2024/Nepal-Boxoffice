@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "mode": "boxoffice",
-  "lastUpdated": "05:16 AM, 11 December 2026",
+  "lastUpdated": "06:06 AM, 11 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -15,6 +15,21 @@
       "sold": 0,
       "reserved": 0,
       "available": 85,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
+      "movie_name": "36 Ko Aankada",
+      "show_id": "10966:suvakamna-cinemas",
+      "venue": "suvakamna-cinemas",
+      "theatre": "Shuvakamana Cinema - Hall-A",
+      "date": "2026-12-11",
+      "time": "09:30",
+      "seats": 190,
+      "sold": 0,
+      "reserved": 0,
+      "available": 190,
       "gross": 0,
       "occupancy_percent": 0.0
     },
@@ -103,10 +118,10 @@
       "time": "08:15",
       "seats": 256,
       "sold": 6,
-      "reserved": 0,
-      "available": 250,
-      "gross": 1470,
-      "occupancy_percent": 2.34
+      "reserved": 1,
+      "available": 249,
+      "gross": 1715,
+      "occupancy_percent": 2.73
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -193,10 +208,40 @@
       "time": "08:30",
       "seats": 210,
       "sold": 0,
-      "reserved": 1,
-      "available": 209,
-      "gross": 230,
-      "occupancy_percent": 0.48
+      "reserved": 0,
+      "available": 210,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
+      "movie_name": "Everest: The Other Side",
+      "show_id": "31869:one-cinemas-new-baneshwor",
+      "venue": "one-cinemas-new-baneshwor",
+      "theatre": "One Cinemas New Baneshwor - Audi 2",
+      "date": "2026-12-11",
+      "time": "09:15",
+      "seats": 203,
+      "sold": 4,
+      "reserved": 0,
+      "available": 199,
+      "gross": 1000,
+      "occupancy_percent": 1.97
+    },
+    {
+      "movie_id": "M7otmKXTXWw2yvwXa9qNWv",
+      "movie_name": "Kabaddi 5",
+      "show_id": "207859:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - AUDI 1",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "seats": 44,
+      "sold": 0,
+      "reserved": 0,
+      "available": 44,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -319,6 +364,36 @@
       "occupancy_percent": 0.0
     },
     {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "31856:one-cinemas-kalimati",
+      "venue": "one-cinemas-kalimati",
+      "theatre": "One Cinemas Kalimati - Audi 1",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "seats": 151,
+      "sold": 14,
+      "reserved": 0,
+      "available": 137,
+      "gross": 3500,
+      "occupancy_percent": 9.27
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "31874:one-cinemas-new-baneshwor",
+      "venue": "one-cinemas-new-baneshwor",
+      "theatre": "One Cinemas New Baneshwor - Premium",
+      "date": "2026-12-11",
+      "time": "09:30",
+      "seats": 67,
+      "sold": 0,
+      "reserved": 0,
+      "available": 67,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
       "movie_name": "Ramayana: Rise of Legend",
       "show_id": "shw_sF4P3dGvj1T1x2h6e9Dq9O:big-movies-updated",
@@ -328,10 +403,25 @@
       "time": "08:30",
       "seats": 271,
       "sold": 5,
-      "reserved": 21,
-      "available": 245,
-      "gross": 6500,
-      "occupancy_percent": 9.59
+      "reserved": 22,
+      "available": 244,
+      "gross": 6750,
+      "occupancy_percent": 9.96
+    },
+    {
+      "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
+      "movie_name": "Ramayana: Rise of Legend",
+      "show_id": "207873:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - AUDI 4",
+      "date": "2026-12-11",
+      "time": "09:00",
+      "seats": 256,
+      "sold": 4,
+      "reserved": 0,
+      "available": 252,
+      "gross": 1140,
+      "occupancy_percent": 1.56
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -347,6 +437,21 @@
       "available": 95,
       "gross": 660,
       "occupancy_percent": 3.06
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "6072:friends-cinemas-illam",
+      "venue": "friends-cinemas-illam",
+      "theatre": "Friends Cinemas - Illam - Audi 1",
+      "date": "2026-12-11",
+      "time": "09:30",
+      "seats": 188,
+      "sold": 5,
+      "reserved": 0,
+      "available": 183,
+      "gross": 950,
+      "occupancy_percent": 2.66
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",

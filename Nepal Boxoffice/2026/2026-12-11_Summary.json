@@ -2,11 +2,11 @@
   {
     "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
     "movie_name": "36 Ko Aankada",
-    "total_shows": 1,
-    "seats": 85,
+    "total_shows": 2,
+    "seats": 275,
     "sold": 0,
     "reserved": 0,
-    "available": 85,
+    "available": 275,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -17,6 +17,16 @@
         "sold": 0,
         "reserved": 0,
         "available": 85,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "suvakamna-cinemas",
+        "total_shows": 1,
+        "seats": 190,
+        "sold": 0,
+        "reserved": 0,
+        "available": 190,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -71,8 +81,8 @@
     "total_shows": 6,
     "seats": 1112,
     "sold": 25,
-    "reserved": 35,
-    "available": 1052,
+    "reserved": 36,
+    "available": 1051,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -121,8 +131,8 @@
         "total_shows": 1,
         "seats": 256,
         "sold": 6,
-        "reserved": 0,
-        "available": 250,
+        "reserved": 1,
+        "available": 249,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -141,11 +151,11 @@
   {
     "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
     "movie_name": "Everest: The Other Side",
-    "total_shows": 3,
-    "seats": 524,
-    "sold": 0,
-    "reserved": 1,
-    "available": 523,
+    "total_shows": 4,
+    "seats": 727,
+    "sold": 4,
+    "reserved": 0,
+    "available": 723,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -164,8 +174,8 @@
         "total_shows": 1,
         "seats": 210,
         "sold": 0,
-        "reserved": 1,
-        "available": 209,
+        "reserved": 0,
+        "available": 210,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -178,17 +188,50 @@
         "available": 101,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-new-baneshwor",
+        "total_shows": 1,
+        "seats": 203,
+        "sold": 4,
+        "reserved": 0,
+        "available": 199,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "M7otmKXTXWw2yvwXa9qNWv",
+    "movie_name": "Kabaddi 5",
+    "total_shows": 1,
+    "seats": 44,
+    "sold": 0,
+    "reserved": 0,
+    "available": 44,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 44,
+        "sold": 0,
+        "reserved": 0,
+        "available": 44,
+        "housefull": 0,
+        "fastfilling": 0
       }
     ]
   },
   {
     "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
     "movie_name": "Maatrubhumi: May War Rest in Peace",
-    "total_shows": 8,
-    "seats": 1597,
-    "sold": 2,
+    "total_shows": 10,
+    "seats": 1815,
+    "sold": 16,
     "reserved": 81,
-    "available": 1514,
+    "available": 1718,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -253,6 +296,26 @@
         "fastfilling": 0
       },
       {
+        "venue": "one-cinemas-kalimati",
+        "total_shows": 1,
+        "seats": 151,
+        "sold": 14,
+        "reserved": 0,
+        "available": 137,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-new-baneshwor",
+        "total_shows": 1,
+        "seats": 67,
+        "sold": 0,
+        "reserved": 0,
+        "available": 67,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
         "seats": 250,
@@ -277,11 +340,11 @@
   {
     "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
     "movie_name": "Ramayana: Rise of Legend",
-    "total_shows": 1,
-    "seats": 271,
-    "sold": 5,
-    "reserved": 21,
-    "available": 245,
+    "total_shows": 2,
+    "seats": 527,
+    "sold": 9,
+    "reserved": 22,
+    "available": 496,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -290,8 +353,18 @@
         "total_shows": 1,
         "seats": 271,
         "sold": 5,
-        "reserved": 21,
-        "available": 245,
+        "reserved": 22,
+        "available": 244,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 256,
+        "sold": 4,
+        "reserved": 0,
+        "available": 252,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -300,14 +373,24 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 1,
-    "seats": 98,
-    "sold": 3,
+    "total_shows": 2,
+    "seats": 286,
+    "sold": 8,
     "reserved": 0,
-    "available": 95,
+    "available": 278,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "friends-cinemas-illam",
+        "total_shows": 1,
+        "seats": 188,
+        "sold": 5,
+        "reserved": 0,
+        "available": 183,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
