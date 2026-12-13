@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "mode": "boxoffice",
-  "lastUpdated": "04:07 PM, 13 December 2026",
+  "lastUpdated": "05:07 PM, 13 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -147,11 +147,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 258,
-      "sold": 0,
+      "sold": 4,
       "reserved": 0,
-      "available": 258,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 254,
+      "gross": 1000,
+      "occupancy_percent": 1.55
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -807,11 +807,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 248,
-      "sold": 5,
-      "reserved": 0,
-      "available": 243,
-      "gross": 2200,
-      "occupancy_percent": 2.02
+      "sold": 16,
+      "reserved": 7,
+      "available": 225,
+      "gross": 10120,
+      "occupancy_percent": 9.27
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -837,11 +837,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 222,
-      "sold": 6,
+      "sold": 8,
       "reserved": 0,
-      "available": 216,
-      "gross": 2640,
-      "occupancy_percent": 2.7
+      "available": 214,
+      "gross": 3520,
+      "occupancy_percent": 3.6
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -867,11 +867,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 268,
-      "sold": 31,
+      "sold": 35,
       "reserved": 92,
-      "available": 145,
-      "gross": 46740,
-      "occupancy_percent": 45.9
+      "available": 141,
+      "gross": 48260,
+      "occupancy_percent": 47.39
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -882,8 +882,8 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 138,
-      "sold": 7,
-      "reserved": 3,
+      "sold": 10,
+      "reserved": 0,
       "available": 128,
       "gross": 3000,
       "occupancy_percent": 7.25
@@ -912,11 +912,11 @@
       "date": "2026-12-13",
       "time": "18:45",
       "seats": 198,
-      "sold": 24,
+      "sold": 26,
       "reserved": 31,
-      "available": 143,
-      "gross": 13200,
-      "occupancy_percent": 27.78
+      "available": 141,
+      "gross": 13680,
+      "occupancy_percent": 28.79
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -947,6 +947,81 @@
       "available": 164,
       "gross": 5980,
       "occupancy_percent": 7.34
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "6118:friends-cinemas-bg-mall",
+      "venue": "friends-cinemas-bg-mall",
+      "theatre": "Friends Cinemas - BG Mall - Atmos 2",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 192,
+      "sold": 0,
+      "reserved": 0,
+      "available": 192,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "fdd98a2f-1764-45c1-8571-b89f6796decd:bishwojyoti-cineplex",
+      "venue": "bishwojyoti-cineplex",
+      "theatre": "iNi Bishwojyoti - Audi - 2",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 89,
+      "sold": 0,
+      "reserved": 0,
+      "available": 89,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "80359:vfx-cinemas",
+      "venue": "vfx-cinemas",
+      "theatre": "VFX Cinemas - AUDI-2",
+      "date": "2026-12-13",
+      "time": "19:50",
+      "seats": 165,
+      "sold": 0,
+      "reserved": 0,
+      "available": 165,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "30625:ck-cinemas",
+      "venue": "ck-cinemas",
+      "theatre": "Ck Cinemas - Audi-2",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 175,
+      "sold": 0,
+      "reserved": 0,
+      "available": 175,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "6103:friends-cinemas-illam",
+      "venue": "friends-cinemas-illam",
+      "theatre": "Friends Cinemas - Illam - Audi 1",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 188,
+      "sold": 0,
+      "reserved": 0,
+      "available": 188,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1559,11 +1634,11 @@
       "date": "2026-12-13",
       "time": "17:30",
       "seats": 132,
-      "sold": 18,
+      "sold": 22,
       "reserved": 0,
-      "available": 114,
-      "gross": 5400,
-      "occupancy_percent": 13.64
+      "available": 110,
+      "gross": 6600,
+      "occupancy_percent": 16.67
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1590,10 +1665,10 @@
       "time": "17:45",
       "seats": 217,
       "sold": 12,
-      "reserved": 1,
-      "available": 204,
-      "gross": 5200,
-      "occupancy_percent": 5.99
+      "reserved": 7,
+      "available": 198,
+      "gross": 7600,
+      "occupancy_percent": 8.76
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1604,11 +1679,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 290,
-      "sold": 6,
+      "sold": 11,
       "reserved": 0,
-      "available": 284,
-      "gross": 1800,
-      "occupancy_percent": 2.07
+      "available": 279,
+      "gross": 3300,
+      "occupancy_percent": 3.79
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1619,11 +1694,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 207,
-      "sold": 10,
-      "reserved": 0,
-      "available": 197,
-      "gross": 4400,
-      "occupancy_percent": 4.83
+      "sold": 23,
+      "reserved": 3,
+      "available": 181,
+      "gross": 11440,
+      "occupancy_percent": 12.56
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1634,11 +1709,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 143,
-      "sold": 7,
-      "reserved": 5,
-      "available": 131,
-      "gross": 4560,
-      "occupancy_percent": 8.39
+      "sold": 9,
+      "reserved": 0,
+      "available": 134,
+      "gross": 3420,
+      "occupancy_percent": 6.29
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1649,11 +1724,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 165,
-      "sold": 8,
+      "sold": 12,
       "reserved": 0,
-      "available": 157,
-      "gross": 3280,
-      "occupancy_percent": 4.85
+      "available": 153,
+      "gross": 4920,
+      "occupancy_percent": 7.27
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1665,10 +1740,10 @@
       "time": "18:15",
       "seats": 265,
       "sold": 7,
-      "reserved": 0,
-      "available": 258,
-      "gross": 2660,
-      "occupancy_percent": 2.64
+      "reserved": 1,
+      "available": 257,
+      "gross": 3040,
+      "occupancy_percent": 3.02
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1679,11 +1754,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 133,
-      "sold": 7,
-      "reserved": 0,
-      "available": 126,
-      "gross": 2100,
-      "occupancy_percent": 5.26
+      "sold": 10,
+      "reserved": 4,
+      "available": 119,
+      "gross": 4200,
+      "occupancy_percent": 10.53
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1724,11 +1799,11 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 519,
-      "sold": 7,
+      "sold": 12,
       "reserved": 0,
-      "available": 512,
-      "gross": 3630,
-      "occupancy_percent": 1.35
+      "available": 507,
+      "gross": 5830,
+      "occupancy_percent": 2.31
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1739,11 +1814,11 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 183,
-      "sold": 61,
-      "reserved": 3,
-      "available": 119,
-      "gross": 30720,
-      "occupancy_percent": 34.97
+      "sold": 65,
+      "reserved": 0,
+      "available": 118,
+      "gross": 31200,
+      "occupancy_percent": 35.52
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1755,10 +1830,10 @@
       "time": "18:45",
       "seats": 263,
       "sold": 2,
-      "reserved": 25,
-      "available": 236,
-      "gross": 13365,
-      "occupancy_percent": 10.27
+      "reserved": 0,
+      "available": 261,
+      "gross": 990,
+      "occupancy_percent": 0.76
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1769,11 +1844,11 @@
       "date": "2026-12-13",
       "time": "18:45",
       "seats": 112,
-      "sold": 0,
-      "reserved": 0,
-      "available": 112,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "sold": 2,
+      "reserved": 2,
+      "available": 108,
+      "gross": 1920,
+      "occupancy_percent": 3.57
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1799,11 +1874,11 @@
       "date": "2026-12-13",
       "time": "19:00",
       "seats": 208,
-      "sold": 8,
-      "reserved": 0,
-      "available": 200,
-      "gross": 3800,
-      "occupancy_percent": 3.85
+      "sold": 18,
+      "reserved": 1,
+      "available": 189,
+      "gross": 9025,
+      "occupancy_percent": 9.13
     },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
@@ -1829,11 +1904,86 @@
       "date": "2026-12-13",
       "time": "19:15",
       "seats": 182,
-      "sold": 4,
+      "sold": 8,
       "reserved": 0,
-      "available": 178,
-      "gross": 1760,
-      "occupancy_percent": 2.2
+      "available": 174,
+      "gross": 3520,
+      "occupancy_percent": 4.4
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "shw_4PbHobYSjM5xazGzPiMZBM:city-cinema",
+      "venue": "city-cinema",
+      "theatre": "City Cinema - HALL A",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 189,
+      "sold": 12,
+      "reserved": 0,
+      "available": 177,
+      "gross": 5640,
+      "occupancy_percent": 6.35
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "208047:qfx-durbar",
+      "venue": "qfx-durbar",
+      "theatre": "QFX Durbar - AUDI 1",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 53,
+      "sold": 11,
+      "reserved": 0,
+      "available": 42,
+      "gross": 15400,
+      "occupancy_percent": 20.75
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "shw_iRwTV0O7kY6HG1xLA0i05x:central-multiplex",
+      "venue": "central-multiplex",
+      "theatre": "Central Multiplex - Screen 2",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "seats": 230,
+      "sold": 5,
+      "reserved": 6,
+      "available": 219,
+      "gross": 5200,
+      "occupancy_percent": 4.78
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "150667:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Theatre",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 169,
+      "sold": 0,
+      "reserved": 15,
+      "available": 154,
+      "gross": 6600,
+      "occupancy_percent": 8.88
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "980:cineroyale",
+      "venue": "cineroyale",
+      "theatre": "Cineroyale - Audi 3",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "seats": 126,
+      "sold": 0,
+      "reserved": 0,
+      "available": 126,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
@@ -2069,11 +2219,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 180,
-      "sold": 0,
+      "sold": 1,
       "reserved": 0,
-      "available": 180,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 179,
+      "gross": 480,
+      "occupancy_percent": 0.56
     },
     {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
@@ -2099,11 +2249,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 150,
-      "sold": 8,
+      "sold": 11,
       "reserved": 0,
-      "available": 142,
-      "gross": 3840,
-      "occupancy_percent": 5.33
+      "available": 139,
+      "gross": 5280,
+      "occupancy_percent": 7.33
     },
     {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
@@ -2129,11 +2279,11 @@
       "date": "2026-12-13",
       "time": "19:30",
       "seats": 98,
-      "sold": 0,
+      "sold": 2,
       "reserved": 0,
-      "available": 98,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 96,
+      "gross": 1180,
+      "occupancy_percent": 2.04
     },
     {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
@@ -2144,11 +2294,26 @@
       "date": "2026-12-13",
       "time": "19:40",
       "seats": 178,
-      "sold": 0,
+      "sold": 2,
       "reserved": 8,
-      "available": 170,
-      "gross": 3520,
-      "occupancy_percent": 4.49
+      "available": 168,
+      "gross": 4400,
+      "occupancy_percent": 5.62
+    },
+    {
+      "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
+      "movie_name": "Everest: The Other Side",
+      "show_id": "208013:qs-cinemas",
+      "venue": "qs-cinemas",
+      "theatre": "QFX Rising Mall - Audi 2",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 129,
+      "sold": 0,
+      "reserved": 0,
+      "available": 129,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "JmRdpkiExEc6PesBhPY6SQ",
@@ -2254,23 +2419,6 @@
       "available": 26,
       "gross": 7920,
       "occupancy_percent": 40.91
-    },
-    {
-      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
-      "movie_name": "Maatrubhumi: May War Rest in Peace",
-      "show_id": "3728:pathivara-cine-plaza",
-      "venue": "pathivara-cine-plaza",
-      "theatre": null,
-      "date": "2026-12-13",
-      "time": null,
-      "seats": 0,
-      "sold": 0,
-      "reserved": 0,
-      "available": 0,
-      "gross": 0,
-      "occupancy_percent": 0,
-      "error": "Invalid JSON from https://khalti.com/api/v5/movie-info/get-show-info/: Expecting value: line 1 column 1 (char 0)",
-      "skipped": true
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2776,11 +2924,11 @@
       "date": "2026-12-13",
       "time": "17:30",
       "seats": 143,
-      "sold": 12,
+      "sold": 16,
       "reserved": 0,
-      "available": 131,
-      "gross": 3600,
-      "occupancy_percent": 8.39
+      "available": 127,
+      "gross": 4800,
+      "occupancy_percent": 11.19
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2791,11 +2939,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 210,
-      "sold": 16,
-      "reserved": 27,
-      "available": 167,
-      "gross": 10320,
-      "occupancy_percent": 20.48
+      "sold": 22,
+      "reserved": 11,
+      "available": 177,
+      "gross": 7920,
+      "occupancy_percent": 15.71
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2821,11 +2969,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 134,
-      "sold": 5,
+      "sold": 7,
       "reserved": 0,
-      "available": 129,
-      "gross": 1500,
-      "occupancy_percent": 3.73
+      "available": 127,
+      "gross": 2100,
+      "occupancy_percent": 5.22
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2851,11 +2999,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 117,
-      "sold": 6,
+      "sold": 8,
       "reserved": 0,
-      "available": 111,
-      "gross": 1800,
-      "occupancy_percent": 5.13
+      "available": 109,
+      "gross": 2400,
+      "occupancy_percent": 6.84
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2896,11 +3044,11 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 176,
-      "sold": 2,
+      "sold": 15,
       "reserved": 0,
-      "available": 174,
-      "gross": 700,
-      "occupancy_percent": 1.14
+      "available": 161,
+      "gross": 5250,
+      "occupancy_percent": 8.52
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2935,6 +3083,21 @@
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
       "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "3728:pathivara-cine-plaza",
+      "venue": "pathivara-cine-plaza",
+      "theatre": "Pathivara Cineplaza - Birtamode - Hall-A",
+      "date": "2026-12-13",
+      "time": "18:45",
+      "seats": 268,
+      "sold": 0,
+      "reserved": 17,
+      "available": 251,
+      "gross": 5100,
+      "occupancy_percent": 6.34
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
       "show_id": "shw_L96tWuduKTOR2nWZ6mwXaB:big-movies-updated",
       "venue": "big-movies-updated",
       "theatre": "Big movies - Audi 3",
@@ -2942,10 +3105,10 @@
       "time": "19:00",
       "seats": 349,
       "sold": 0,
-      "reserved": 25,
-      "available": 324,
-      "gross": 12375,
-      "occupancy_percent": 7.16
+      "reserved": 0,
+      "available": 349,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -2972,10 +3135,10 @@
       "time": "19:00",
       "seats": 118,
       "sold": 0,
-      "reserved": 0,
-      "available": 118,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "reserved": 2,
+      "available": 116,
+      "gross": 800,
+      "occupancy_percent": 1.69
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -3001,9 +3164,129 @@
       "date": "2026-12-13",
       "time": "19:15",
       "seats": 199,
+      "sold": 3,
+      "reserved": 0,
+      "available": 196,
+      "gross": 990,
+      "occupancy_percent": 1.51
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "15301:infinity-movies",
+      "venue": "infinity-movies",
+      "theatre": "Infinity Movies - Audi 2",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 154,
       "sold": 0,
       "reserved": 0,
-      "available": 199,
+      "available": 154,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "d44cbc7d-e172-4fda-ad59-98cc7fa6035f:ini-bhairahawa-bhatbhateni",
+      "venue": "ini-bhairahawa-bhatbhateni",
+      "theatre": "iNi BBSM Bhairahawa - Audi - 2",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 198,
+      "sold": 0,
+      "reserved": 0,
+      "available": 198,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "956911be-2459-4fd0-aca6-d320d99cf8c7:ini-qbox-butwal",
+      "venue": "ini-qbox-butwal",
+      "theatre": "iNi Butwal - Audi - 2",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "seats": 196,
+      "sold": 14,
+      "reserved": 0,
+      "available": 182,
+      "gross": 4900,
+      "occupancy_percent": 7.14
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "21834286-ebf9-4466-af9d-aabf6653036b:ini-cinemas-nb-center",
+      "venue": "ini-cinemas-nb-center",
+      "theatre": "iNi NB Center - Audi - 2 DTS: X",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "seats": 210,
+      "sold": 0,
+      "reserved": 0,
+      "available": 210,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "shw_4aRCxrXGbK9f8VtHhzTDfy:central-multiplex",
+      "venue": "central-multiplex",
+      "theatre": "Central Multiplex - Screen 1",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 230,
+      "sold": 0,
+      "reserved": 6,
+      "available": 224,
+      "gross": 3450,
+      "occupancy_percent": 2.61
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "725421:elite-cinemas",
+      "venue": "elite-cinemas",
+      "theatre": "Elite Cinemas - Hall-2",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 143,
+      "sold": 0,
+      "reserved": 0,
+      "available": 143,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "6123:friends-cinemas-bg-mall",
+      "venue": "friends-cinemas-bg-mall",
+      "theatre": "Friends Cinemas - BG Mall - Atmos 1",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "seats": 180,
+      "sold": 0,
+      "reserved": 0,
+      "available": 180,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "208518:qfx-durbar",
+      "venue": "qfx-durbar",
+      "theatre": "QFX Durbar - AUDI 02",
+      "date": "2026-12-13",
+      "time": "20:30",
+      "seats": 51,
+      "sold": 0,
+      "reserved": 0,
+      "available": 51,
       "gross": 0,
       "occupancy_percent": 0.0
     },
@@ -3031,11 +3314,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 44,
-      "sold": 7,
+      "sold": 9,
       "reserved": 0,
-      "available": 37,
-      "gross": 3080,
-      "occupancy_percent": 15.91
+      "available": 35,
+      "gross": 3960,
+      "occupancy_percent": 20.45
     },
     {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
@@ -3331,11 +3614,11 @@
       "date": "2026-12-13",
       "time": "17:30",
       "seats": 136,
-      "sold": 20,
+      "sold": 8,
       "reserved": 0,
-      "available": 116,
-      "gross": 9800,
-      "occupancy_percent": 14.71
+      "available": 128,
+      "gross": 4040,
+      "occupancy_percent": 5.88
     },
     {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
@@ -3361,11 +3644,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 259,
-      "sold": 11,
+      "sold": 13,
       "reserved": 0,
-      "available": 248,
-      "gross": 5720,
-      "occupancy_percent": 4.25
+      "available": 246,
+      "gross": 6760,
+      "occupancy_percent": 5.02
     },
     {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
@@ -3376,11 +3659,11 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 67,
-      "sold": 11,
-      "reserved": 0,
-      "available": 56,
-      "gross": 6600,
-      "occupancy_percent": 16.42
+      "sold": 22,
+      "reserved": 1,
+      "available": 44,
+      "gross": 15000,
+      "occupancy_percent": 34.33
     },
     {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
@@ -4201,11 +4484,11 @@
       "date": "2026-12-13",
       "time": "17:30",
       "seats": 98,
-      "sold": 0,
+      "sold": 9,
       "reserved": 0,
-      "available": 98,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 89,
+      "gross": 3960,
+      "occupancy_percent": 9.18
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -4216,11 +4499,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 126,
-      "sold": 11,
+      "sold": 17,
       "reserved": 0,
-      "available": 115,
-      "gross": 4800,
-      "occupancy_percent": 8.73
+      "available": 109,
+      "gross": 7200,
+      "occupancy_percent": 13.49
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -4246,11 +4529,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 204,
-      "sold": 10,
+      "sold": 12,
       "reserved": 0,
-      "available": 194,
-      "gross": 3000,
-      "occupancy_percent": 4.9
+      "available": 192,
+      "gross": 3600,
+      "occupancy_percent": 5.88
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -4261,11 +4544,11 @@
       "date": "2026-12-13",
       "time": "18:15",
       "seats": 134,
-      "sold": 5,
+      "sold": 8,
       "reserved": 0,
-      "available": 129,
-      "gross": 1500,
-      "occupancy_percent": 3.73
+      "available": 126,
+      "gross": 2400,
+      "occupancy_percent": 5.97
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -4277,10 +4560,10 @@
       "time": "18:30",
       "seats": 201,
       "sold": 2,
-      "reserved": 4,
-      "available": 195,
-      "gross": 2400,
-      "occupancy_percent": 2.99
+      "reserved": 0,
+      "available": 199,
+      "gross": 800,
+      "occupancy_percent": 1.0
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
@@ -4339,6 +4622,51 @@
       "sold": 0,
       "reserved": 0,
       "available": 240,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "6108:friends-cinema-butwal-royal-cine-hub",
+      "venue": "friends-cinema-butwal-royal-cine-hub",
+      "theatre": "Friends Cinema - Butwal - Audi 1",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "seats": 213,
+      "sold": 0,
+      "reserved": 0,
+      "available": 213,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "80355:vfx-cinemas",
+      "venue": "vfx-cinemas",
+      "theatre": "VFX Cinemas - AUDI -1",
+      "date": "2026-12-13",
+      "time": "20:00",
+      "seats": 247,
+      "sold": 0,
+      "reserved": 0,
+      "available": 247,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "15304:infinity-movies",
+      "venue": "infinity-movies",
+      "theatre": "Infinity Movies - Audi 1",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 181,
+      "sold": 0,
+      "reserved": 0,
+      "available": 181,
       "gross": 0,
       "occupancy_percent": 0.0
     },
@@ -4966,11 +5294,11 @@
       "date": "2026-12-13",
       "time": "17:30",
       "seats": 192,
-      "sold": 32,
+      "sold": 36,
       "reserved": 0,
-      "available": 160,
-      "gross": 12800,
-      "occupancy_percent": 16.67
+      "available": 156,
+      "gross": 14400,
+      "occupancy_percent": 18.75
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -4981,11 +5309,11 @@
       "date": "2026-12-13",
       "time": "17:45",
       "seats": 175,
-      "sold": 2,
+      "sold": 10,
       "reserved": 0,
-      "available": 173,
-      "gross": 800,
-      "occupancy_percent": 1.14
+      "available": 165,
+      "gross": 4000,
+      "occupancy_percent": 5.71
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -4996,11 +5324,11 @@
       "date": "2026-12-13",
       "time": "18:00",
       "seats": 183,
-      "sold": 20,
-      "reserved": 0,
-      "available": 163,
-      "gross": 8800,
-      "occupancy_percent": 10.93
+      "sold": 22,
+      "reserved": 2,
+      "available": 159,
+      "gross": 10560,
+      "occupancy_percent": 13.11
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5026,11 +5354,11 @@
       "date": "2026-12-13",
       "time": "18:30",
       "seats": 212,
-      "sold": 14,
-      "reserved": 19,
-      "available": 179,
-      "gross": 11430,
-      "occupancy_percent": 15.57
+      "sold": 17,
+      "reserved": 23,
+      "available": 172,
+      "gross": 13810,
+      "occupancy_percent": 18.87
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5041,11 +5369,11 @@
       "date": "2026-12-13",
       "time": "18:45",
       "seats": 203,
-      "sold": 39,
-      "reserved": 0,
-      "available": 164,
-      "gross": 18525,
-      "occupancy_percent": 19.21
+      "sold": 47,
+      "reserved": 1,
+      "available": 155,
+      "gross": 22800,
+      "occupancy_percent": 23.65
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5056,11 +5384,11 @@
       "date": "2026-12-13",
       "time": "18:45",
       "seats": 259,
-      "sold": 16,
+      "sold": 18,
       "reserved": 0,
-      "available": 243,
-      "gross": 7040,
-      "occupancy_percent": 6.18
+      "available": 241,
+      "gross": 7920,
+      "occupancy_percent": 6.95
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5071,11 +5399,11 @@
       "date": "2026-12-13",
       "time": "19:00",
       "seats": 182,
-      "sold": 15,
+      "sold": 18,
       "reserved": 2,
-      "available": 165,
-      "gross": 8160,
-      "occupancy_percent": 9.34
+      "available": 162,
+      "gross": 9600,
+      "occupancy_percent": 10.99
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5101,11 +5429,11 @@
       "date": "2026-12-13",
       "time": "19:15",
       "seats": 139,
-      "sold": 10,
+      "sold": 12,
       "reserved": 0,
-      "available": 129,
-      "gross": 4100,
-      "occupancy_percent": 7.19
+      "available": 127,
+      "gross": 4920,
+      "occupancy_percent": 8.63
     },
     {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
@@ -5116,11 +5444,56 @@
       "date": "2026-12-13",
       "time": "19:30",
       "seats": 214,
-      "sold": 0,
-      "reserved": 4,
-      "available": 210,
-      "gross": 1200,
-      "occupancy_percent": 1.87
+      "sold": 9,
+      "reserved": 16,
+      "available": 189,
+      "gross": 7500,
+      "occupancy_percent": 11.68
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "208116:pokhara-cineplex",
+      "venue": "pokhara-cineplex",
+      "theatre": "QFX Cinemas Trade Mall - AUDI 1",
+      "date": "2026-12-13",
+      "time": "19:45",
+      "seats": 359,
+      "sold": 2,
+      "reserved": 0,
+      "available": 357,
+      "gross": 1100,
+      "occupancy_percent": 0.56
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "150672:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Dine",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 60,
+      "sold": 1,
+      "reserved": 20,
+      "available": 39,
+      "gross": 13650,
+      "occupancy_percent": 35.0
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "6654e82f-6f6e-45d4-9b3e-93860907d303:ini-lotse-ktm",
+      "venue": "ini-lotse-ktm",
+      "theatre": "iNi Lotse - Audi - 1",
+      "date": "2026-12-13",
+      "time": "20:15",
+      "seats": 240,
+      "sold": 2,
+      "reserved": 62,
+      "available": 176,
+      "gross": 26240,
+      "occupancy_percent": 26.67
     }
   ]
 }
