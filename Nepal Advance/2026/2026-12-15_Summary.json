@@ -2,14 +2,24 @@
   {
     "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
     "movie_name": "36 Ko Aankada",
-    "total_shows": 1,
-    "seats": 165,
+    "total_shows": 2,
+    "seats": 240,
     "sold": 0,
     "reserved": 0,
-    "available": 165,
+    "available": 240,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "kamal-binayak-cinemas",
+        "total_shows": 1,
+        "seats": 75,
+        "sold": 0,
+        "reserved": 0,
+        "available": 75,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "vfx-cinemas",
         "total_shows": 1,
@@ -58,11 +68,11 @@
   {
     "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
     "movie_name": "Batulo Jun",
-    "total_shows": 34,
-    "seats": 6791,
+    "total_shows": 35,
+    "seats": 6866,
     "sold": 0,
     "reserved": 24,
-    "available": 6767,
+    "available": 6842,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -153,6 +163,16 @@
         "sold": 0,
         "reserved": 0,
         "available": 588,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kamal-binayak-cinemas",
+        "total_shows": 1,
+        "seats": 75,
+        "sold": 0,
+        "reserved": 0,
+        "available": 75,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -253,9 +273,9 @@
     "movie_name": "Eetha",
     "total_shows": 45,
     "seats": 8391,
-    "sold": 54,
+    "sold": 61,
     "reserved": 102,
-    "available": 8235,
+    "available": 8228,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -273,9 +293,9 @@
         "venue": "central-multiplex",
         "total_shows": 4,
         "seats": 920,
-        "sold": 18,
+        "sold": 23,
         "reserved": 44,
-        "available": 858,
+        "available": 853,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -363,9 +383,9 @@
         "venue": "qfx-butwal",
         "total_shows": 1,
         "seats": 176,
-        "sold": 0,
+        "sold": 2,
         "reserved": 0,
-        "available": 176,
+        "available": 174,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -1095,11 +1115,11 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 35,
-    "seats": 6832,
+    "total_shows": 36,
+    "seats": 6907,
     "sold": 15,
     "reserved": 30,
-    "available": 6787,
+    "available": 6862,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -1200,6 +1220,16 @@
         "sold": 0,
         "reserved": 0,
         "available": 199,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kamal-binayak-cinemas",
+        "total_shows": 1,
+        "seats": 75,
+        "sold": 0,
+        "reserved": 0,
+        "available": 75,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -1331,8 +1361,8 @@
     "total_shows": 26,
     "seats": 4651,
     "sold": 23,
-    "reserved": 74,
-    "available": 4554,
+    "reserved": 76,
+    "available": 4552,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -1361,8 +1391,8 @@
         "total_shows": 2,
         "seats": 396,
         "sold": 0,
-        "reserved": 33,
-        "available": 363,
+        "reserved": 34,
+        "available": 362,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -1471,8 +1501,8 @@
         "total_shows": 2,
         "seats": 518,
         "sold": 3,
-        "reserved": 0,
-        "available": 515,
+        "reserved": 1,
+        "available": 514,
         "housefull": 0,
         "fastfilling": 0
       },
