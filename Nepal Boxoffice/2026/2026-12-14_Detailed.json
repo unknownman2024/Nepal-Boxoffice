@@ -1,8 +1,38 @@
 {
   "date": "2026-12-14",
   "mode": "boxoffice",
-  "lastUpdated": "05:16 AM, 14 December 2026",
+  "lastUpdated": "06:06 AM, 14 December 2026",
   "shows": [
+    {
+      "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
+      "movie_name": "36 Ko Aankada",
+      "show_id": "10979:suvakamna-cinemas",
+      "venue": "suvakamna-cinemas",
+      "theatre": "Shuvakamana Cinema - Hall-A",
+      "date": "2026-12-14",
+      "time": "09:15",
+      "seats": 190,
+      "sold": 0,
+      "reserved": 0,
+      "available": 190,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
+      "movie_name": "Batulo Jun",
+      "show_id": "208360:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - AUDI 3",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "seats": 222,
+      "sold": 5,
+      "reserved": 0,
+      "available": 217,
+      "gross": 1100,
+      "occupancy_percent": 2.25
+    },
     {
       "movie_id": "CvpQoijWN24eJFivFzCkRd",
       "movie_name": "Eetha",
@@ -34,6 +64,21 @@
       "occupancy_percent": 30.0
     },
     {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "shw_gzE7fY5ikhW4RXS5wKkF2l:big-movies-updated",
+      "venue": "big-movies-updated",
+      "theatre": "Big movies - Audi 1",
+      "date": "2026-12-14",
+      "time": "09:30",
+      "seats": 271,
+      "sold": 2,
+      "reserved": 24,
+      "available": 245,
+      "gross": 6500,
+      "occupancy_percent": 9.59
+    },
+    {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
       "movie_name": "Everest: The Other Side",
       "show_id": "150673:cdc-cinemas",
@@ -60,6 +105,21 @@
       "sold": 0,
       "reserved": 0,
       "available": 192,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "M7otmKXTXWw2yvwXa9qNWv",
+      "movie_name": "Kabaddi 5",
+      "show_id": "208337:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - AUDI 1",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "seats": 44,
+      "sold": 0,
+      "reserved": 0,
+      "available": 44,
       "gross": 0,
       "occupancy_percent": 0.0
     },
@@ -94,6 +154,21 @@
       "occupancy_percent": 0.78
     },
     {
+      "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
+      "movie_name": "Ramayana: Rise of Legend",
+      "show_id": "208371:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - AUDI 6",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "seats": 250,
+      "sold": 5,
+      "reserved": 0,
+      "available": 245,
+      "gross": 1425,
+      "occupancy_percent": 2.0
+    },
+    {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
       "movie_name": "Sindure Jatra",
       "show_id": "208572:qfx-guna-cinema",
@@ -107,6 +182,36 @@
       "available": 84,
       "gross": 220,
       "occupancy_percent": 1.18
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "shw_ayRVH3QSmMYhADMHba1GjO:big-movies-updated",
+      "venue": "big-movies-updated",
+      "theatre": "Big movies - Audi 3",
+      "date": "2026-12-14",
+      "time": "09:30",
+      "seats": 349,
+      "sold": 0,
+      "reserved": 25,
+      "available": 324,
+      "gross": 6250,
+      "occupancy_percent": 7.16
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "208339:qfx-guna-cinema",
+      "venue": "qfx-guna-cinema",
+      "theatre": "QFX Guna Cinema - Audi 02",
+      "date": "2026-12-14",
+      "time": "09:00",
+      "seats": 98,
+      "sold": 20,
+      "reserved": 0,
+      "available": 78,
+      "gross": 4400,
+      "occupancy_percent": 20.41
     }
   ]
 }
