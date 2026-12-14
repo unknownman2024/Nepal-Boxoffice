@@ -48,21 +48,31 @@
   {
     "movie_id": "CvpQoijWN24eJFivFzCkRd",
     "movie_name": "Eetha",
-    "total_shows": 3,
-    "seats": 514,
+    "total_shows": 4,
+    "seats": 651,
     "sold": 9,
-    "reserved": 42,
-    "available": 463,
+    "reserved": 44,
+    "available": 598,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "bamel-cinemas",
+        "total_shows": 1,
+        "seats": 137,
+        "sold": 0,
+        "reserved": 1,
+        "available": 136,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "big-movies-updated",
         "total_shows": 1,
         "seats": 271,
         "sold": 2,
-        "reserved": 24,
-        "available": 245,
+        "reserved": 25,
+        "available": 244,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -91,11 +101,11 @@
   {
     "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
     "movie_name": "Everest: The Other Side",
-    "total_shows": 2,
-    "seats": 361,
+    "total_shows": 3,
+    "seats": 459,
     "sold": 0,
-    "reserved": 20,
-    "available": 341,
+    "reserved": 26,
+    "available": 433,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -106,6 +116,16 @@
         "sold": 0,
         "reserved": 20,
         "available": 149,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "city-cinema",
+        "total_shows": 1,
+        "seats": 98,
+        "sold": 0,
+        "reserved": 6,
+        "available": 92,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -147,14 +167,24 @@
   {
     "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
     "movie_name": "Maatrubhumi: May War Rest in Peace",
-    "total_shows": 2,
-    "seats": 436,
-    "sold": 2,
-    "reserved": 0,
-    "available": 434,
+    "total_shows": 3,
+    "seats": 699,
+    "sold": 4,
+    "reserved": 25,
+    "available": 670,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 263,
+        "sold": 0,
+        "reserved": 25,
+        "available": 238,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "friends-cinemas-bg-mall",
         "total_shows": 1,
@@ -169,9 +199,9 @@
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
         "seats": 256,
-        "sold": 2,
+        "sold": 4,
         "reserved": 0,
-        "available": 254,
+        "available": 252,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -203,11 +233,11 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 2,
-    "seats": 434,
-    "sold": 1,
+    "total_shows": 3,
+    "seats": 719,
+    "sold": 3,
     "reserved": 25,
-    "available": 408,
+    "available": 691,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -222,12 +252,22 @@
         "fastfilling": 0
       },
       {
+        "venue": "kirtipur-cineplex",
+        "total_shows": 1,
+        "seats": 285,
+        "sold": 0,
+        "reserved": 0,
+        "available": 285,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
         "seats": 85,
-        "sold": 1,
+        "sold": 3,
         "reserved": 0,
-        "available": 84,
+        "available": 82,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -236,14 +276,24 @@
   {
     "movie_id": "jJkHu2YN6raL9RNYyQisgR",
     "movie_name": "Tunnel 26",
-    "total_shows": 1,
-    "seats": 98,
-    "sold": 20,
-    "reserved": 0,
-    "available": 78,
+    "total_shows": 2,
+    "seats": 267,
+    "sold": 21,
+    "reserved": 20,
+    "available": 226,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 169,
+        "sold": 1,
+        "reserved": 20,
+        "available": 148,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
