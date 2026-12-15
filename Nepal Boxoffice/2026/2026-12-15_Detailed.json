@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "mode": "boxoffice",
-  "lastUpdated": "06:06 AM, 15 December 2026",
+  "lastUpdated": "07:06 AM, 15 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -49,6 +49,36 @@
       "occupancy_percent": 36.67
     },
     {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "shw_QzFRycFmuOaKIGSksBuzVO:big-movies-updated",
+      "venue": "big-movies-updated",
+      "theatre": "Big movies - Audi 3",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "seats": 349,
+      "sold": 4,
+      "reserved": 25,
+      "available": 320,
+      "gross": 7250,
+      "occupancy_percent": 8.31
+    },
+    {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "6171:kirtipur-cineplex",
+      "venue": "kirtipur-cineplex",
+      "theatre": "Kirtipur Cineplex - Audi-1",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "seats": 285,
+      "sold": 0,
+      "reserved": 1,
+      "available": 284,
+      "gross": 175,
+      "occupancy_percent": 0.35
+    },
+    {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
       "movie_name": "Everest: The Other Side",
       "show_id": "150690:cdc-cinemas",
@@ -79,6 +109,21 @@
       "occupancy_percent": 0.52
     },
     {
+      "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
+      "movie_name": "Everest: The Other Side",
+      "show_id": "shw_N6sfOIa03NC8DWjU14m6P9:city-cinema",
+      "venue": "city-cinema",
+      "theatre": "City Cinema - HALL B",
+      "date": "2026-12-15",
+      "time": "10:30",
+      "seats": 98,
+      "sold": 0,
+      "reserved": 0,
+      "available": 98,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
       "movie_id": "M7otmKXTXWw2yvwXa9qNWv",
       "movie_name": "Kabaddi 5",
       "show_id": "208400:qfx-guna-cinema",
@@ -102,11 +147,11 @@
       "date": "2026-12-15",
       "time": "08:00",
       "seats": 180,
-      "sold": 0,
+      "sold": 2,
       "reserved": 0,
-      "available": 180,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 178,
+      "gross": 400,
+      "occupancy_percent": 1.11
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -117,9 +162,24 @@
       "date": "2026-12-15",
       "time": "08:30",
       "seats": 256,
+      "sold": 2,
+      "reserved": 0,
+      "available": 254,
+      "gross": 540,
+      "occupancy_percent": 0.78
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "273654:bamel-cinemas",
+      "venue": "bamel-cinemas",
+      "theatre": "Bamel Cinemas - Audi 1",
+      "date": "2026-12-15",
+      "time": "10:15",
+      "seats": 137,
       "sold": 0,
       "reserved": 0,
-      "available": 256,
+      "available": 137,
       "gross": 0,
       "occupancy_percent": 0.0
     },
@@ -152,6 +212,51 @@
       "available": 85,
       "gross": 0,
       "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "shw_sjjgwfc8Q4i34yZgJVlMMk:big-movies-updated",
+      "venue": "big-movies-updated",
+      "theatre": "Big movies - Audi 1",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "seats": 271,
+      "sold": 0,
+      "reserved": 22,
+      "available": 249,
+      "gross": 5500,
+      "occupancy_percent": 8.12
+    },
+    {
+      "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+      "movie_name": "Sindure Jatra",
+      "show_id": "6142:friends-cinemas-illam",
+      "venue": "friends-cinemas-illam",
+      "theatre": "Friends Cinemas - Illam - Audi 1",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "seats": 188,
+      "sold": 0,
+      "reserved": 0,
+      "available": 188,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+      "movie_name": "Tunnel 26",
+      "show_id": "150691:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Theatre",
+      "date": "2026-12-15",
+      "time": "10:00",
+      "seats": 169,
+      "sold": 4,
+      "reserved": 15,
+      "available": 150,
+      "gross": 3925,
+      "occupancy_percent": 11.24
     }
   ]
 }
