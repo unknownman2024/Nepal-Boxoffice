@@ -2,13 +2,13 @@
   {
     "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
     "movie_name": "Dune: Part Three",
-    "total_shows": 15,
-    "seats": 2727,
-    "sold": 1034,
-    "reserved": 12,
-    "available": 1681,
+    "total_shows": 34,
+    "seats": 6475,
+    "sold": 2330,
+    "reserved": 32,
+    "available": 4113,
     "housefull": 0,
-    "fastfilling": 4,
+    "fastfilling": 10,
     "venues": [
       {
         "venue": "big-movies-updated",
@@ -41,6 +41,26 @@
         "fastfilling": 0
       },
       {
+        "venue": "chitwan-cineplex",
+        "total_shows": 1,
+        "seats": 219,
+        "sold": 80,
+        "reserved": 0,
+        "available": 139,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ck-cinemas",
+        "total_shows": 1,
+        "seats": 175,
+        "sold": 7,
+        "reserved": 0,
+        "available": 168,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "friends-cinemas-bg-mall",
         "total_shows": 1,
         "seats": 180,
@@ -62,11 +82,11 @@
       },
       {
         "venue": "ini-cinemas-nb-center",
-        "total_shows": 1,
-        "seats": 177,
-        "sold": 83,
+        "total_shows": 2,
+        "seats": 387,
+        "sold": 107,
         "reserved": 0,
-        "available": 94,
+        "available": 280,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -82,33 +102,83 @@
       },
       {
         "venue": "ini-qbox-butwal",
-        "total_shows": 1,
-        "seats": 196,
-        "sold": 89,
+        "total_shows": 2,
+        "seats": 392,
+        "sold": 138,
         "reserved": 0,
-        "available": 107,
+        "available": 254,
         "housefull": 0,
         "fastfilling": 0
       },
       {
-        "venue": "qfx-bhaktapur",
+        "venue": "jai-nepal-cinema",
         "total_shows": 1,
-        "seats": 248,
-        "sold": 142,
+        "seats": 306,
+        "sold": 34,
         "reserved": 0,
-        "available": 106,
+        "available": 272,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kirtipur-cineplex",
+        "total_shows": 1,
+        "seats": 285,
+        "sold": 16,
+        "reserved": 1,
+        "available": 268,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-new-baneshwor",
+        "total_shows": 1,
+        "seats": 208,
+        "sold": 133,
+        "reserved": 0,
+        "available": 75,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "qfx-bhaktapur",
+        "total_shows": 2,
+        "seats": 495,
+        "sold": 275,
+        "reserved": 1,
+        "available": 219,
+        "housefull": 0,
+        "fastfilling": 2
+      },
+      {
+        "venue": "qfx-chhaya",
+        "total_shows": 2,
+        "seats": 262,
+        "sold": 92,
+        "reserved": 0,
+        "available": 170,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-civil",
+        "total_shows": 1,
+        "seats": 259,
+        "sold": 141,
+        "reserved": 1,
+        "available": 117,
         "housefull": 0,
         "fastfilling": 1
       },
       {
         "venue": "qfx-durbar",
-        "total_shows": 1,
-        "seats": 51,
-        "sold": 22,
+        "total_shows": 2,
+        "seats": 104,
+        "sold": 51,
         "reserved": 0,
-        "available": 29,
+        "available": 53,
         "housefull": 0,
-        "fastfilling": 0
+        "fastfilling": 1
       },
       {
         "venue": "qfx-guna-cinema",
@@ -121,32 +191,62 @@
         "fastfilling": 0
       },
       {
-        "venue": "qfx-labim",
+        "venue": "qfx-jalma",
         "total_shows": 1,
-        "seats": 182,
-        "sold": 104,
-        "reserved": 0,
-        "available": 78,
+        "seats": 235,
+        "sold": 118,
+        "reserved": 2,
+        "available": 115,
         "housefull": 0,
         "fastfilling": 1
+      },
+      {
+        "venue": "qfx-labim",
+        "total_shows": 2,
+        "seats": 362,
+        "sold": 225,
+        "reserved": 0,
+        "available": 137,
+        "housefull": 0,
+        "fastfilling": 2
       },
       {
         "venue": "qfx-one-stop-mall",
-        "total_shows": 1,
-        "seats": 133,
-        "sold": 94,
-        "reserved": 0,
-        "available": 39,
+        "total_shows": 2,
+        "seats": 271,
+        "sold": 127,
+        "reserved": 1,
+        "available": 143,
         "housefull": 0,
         "fastfilling": 1
       },
       {
-        "venue": "qs-cinemas",
-        "total_shows": 1,
-        "seats": 129,
-        "sold": 38,
+        "venue": "qfx-square-mall",
+        "total_shows": 2,
+        "seats": 342,
+        "sold": 126,
         "reserved": 0,
-        "available": 91,
+        "available": 216,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qs-cinemas",
+        "total_shows": 2,
+        "seats": 311,
+        "sold": 105,
+        "reserved": 2,
+        "available": 204,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ranjana-cineplex",
+        "total_shows": 1,
+        "seats": 251,
+        "sold": 93,
+        "reserved": 12,
+        "available": 146,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -155,11 +255,11 @@
   {
     "movie_id": "CvpQoijWN24eJFivFzCkRd",
     "movie_name": "Eetha",
-    "total_shows": 1,
-    "seats": 60,
-    "sold": 0,
+    "total_shows": 3,
+    "seats": 407,
+    "sold": 11,
     "reserved": 16,
-    "available": 44,
+    "available": 380,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -170,6 +270,141 @@
         "sold": 0,
         "reserved": 16,
         "available": 44,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 183,
+        "sold": 11,
+        "reserved": 0,
+        "available": 172,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ranjana-cineplex",
+        "total_shows": 1,
+        "seats": 164,
+        "sold": 0,
+        "reserved": 0,
+        "available": 164,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
+    "movie_name": "Everest: The Other Side",
+    "total_shows": 1,
+    "seats": 192,
+    "sold": 0,
+    "reserved": 0,
+    "available": 192,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "friends-cinemas-bg-mall",
+        "total_shows": 1,
+        "seats": 192,
+        "sold": 0,
+        "reserved": 0,
+        "available": 192,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+    "movie_name": "Maatrubhumi: May War Rest in Peace",
+    "total_shows": 1,
+    "seats": 271,
+    "sold": 0,
+    "reserved": 0,
+    "available": 271,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 271,
+        "sold": 0,
+        "reserved": 0,
+        "available": 271,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
+    "movie_name": "Ramayana: Rise of Legend",
+    "total_shows": 1,
+    "seats": 139,
+    "sold": 4,
+    "reserved": 0,
+    "available": 135,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "qfx-square-mall",
+        "total_shows": 1,
+        "seats": 139,
+        "sold": 4,
+        "reserved": 0,
+        "available": 135,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+    "movie_name": "Sindure Jatra",
+    "total_shows": 1,
+    "seats": 98,
+    "sold": 0,
+    "reserved": 0,
+    "available": 98,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 98,
+        "sold": 0,
+        "reserved": 0,
+        "available": 98,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+    "movie_name": "Tunnel 26",
+    "total_shows": 1,
+    "seats": 85,
+    "sold": 23,
+    "reserved": 0,
+    "available": 62,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 85,
+        "sold": 23,
+        "reserved": 0,
+        "available": 62,
         "housefull": 0,
         "fastfilling": 0
       }
