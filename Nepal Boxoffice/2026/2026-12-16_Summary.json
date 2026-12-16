@@ -25,11 +25,11 @@
   {
     "movie_id": "CvpQoijWN24eJFivFzCkRd",
     "movie_name": "Eetha",
-    "total_shows": 1,
-    "seats": 263,
-    "sold": 0,
+    "total_shows": 2,
+    "seats": 479,
+    "sold": 1,
     "reserved": 25,
-    "available": 238,
+    "available": 453,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -42,20 +42,40 @@
         "available": 238,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "ck-cinemas",
+        "total_shows": 1,
+        "seats": 216,
+        "sold": 1,
+        "reserved": 0,
+        "available": 215,
+        "housefull": 0,
+        "fastfilling": 0
       }
     ]
   },
   {
     "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
     "movie_name": "Everest: The Other Side",
-    "total_shows": 1,
-    "seats": 192,
+    "total_shows": 2,
+    "seats": 361,
     "sold": 0,
-    "reserved": 0,
-    "available": 192,
+    "reserved": 15,
+    "available": 346,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 169,
+        "sold": 0,
+        "reserved": 15,
+        "available": 154,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "friends-cinemas-bg-mall",
         "total_shows": 1,
@@ -71,14 +91,34 @@
   {
     "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
     "movie_name": "Maatrubhumi: May War Rest in Peace",
-    "total_shows": 3,
-    "seats": 496,
-    "sold": 0,
-    "reserved": 17,
-    "available": 479,
+    "total_shows": 5,
+    "seats": 982,
+    "sold": 1,
+    "reserved": 42,
+    "available": 939,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "bamel-cinemas",
+        "total_shows": 1,
+        "seats": 137,
+        "sold": 0,
+        "reserved": 0,
+        "available": 137,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 349,
+        "sold": 1,
+        "reserved": 25,
+        "available": 323,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "cdc-cinemas",
         "total_shows": 1,
@@ -137,14 +177,24 @@
   {
     "movie_id": "S9ovFg9p57NZ8pr2podzFx",
     "movie_name": "Sindure Jatra",
-    "total_shows": 2,
-    "seats": 288,
+    "total_shows": 3,
+    "seats": 476,
     "sold": 0,
     "reserved": 0,
-    "available": 288,
+    "available": 476,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "friends-cinemas-illam",
+        "total_shows": 1,
+        "seats": 188,
+        "sold": 0,
+        "reserved": 0,
+        "available": 188,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "qfx-guna-cinema",
         "total_shows": 1,
@@ -162,6 +212,29 @@
         "sold": 0,
         "reserved": 0,
         "available": 190,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "jJkHu2YN6raL9RNYyQisgR",
+    "movie_name": "Tunnel 26",
+    "total_shows": 1,
+    "seats": 271,
+    "sold": 2,
+    "reserved": 22,
+    "available": 247,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 271,
+        "sold": 2,
+        "reserved": 22,
+        "available": 247,
         "housefull": 0,
         "fastfilling": 0
       }
