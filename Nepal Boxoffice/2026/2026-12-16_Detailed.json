@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "mode": "boxoffice",
-  "lastUpdated": "06:50 AM, 16 December 2026",
+  "lastUpdated": "07:06 AM, 16 December 2026",
   "shows": [
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -34,6 +34,21 @@
       "occupancy_percent": 9.51
     },
     {
+      "movie_id": "CvpQoijWN24eJFivFzCkRd",
+      "movie_name": "Eetha",
+      "show_id": "30647:ck-cinemas",
+      "venue": "ck-cinemas",
+      "theatre": "Ck Cinemas - Audi 1",
+      "date": "2026-12-16",
+      "time": "10:45",
+      "seats": 216,
+      "sold": 1,
+      "reserved": 0,
+      "available": 215,
+      "gross": 200,
+      "occupancy_percent": 0.46
+    },
+    {
       "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
       "movie_name": "Everest: The Other Side",
       "show_id": "6173:friends-cinemas-bg-mall",
@@ -47,6 +62,21 @@
       "available": 192,
       "gross": 0,
       "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
+      "movie_name": "Everest: The Other Side",
+      "show_id": "150708:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Theatre",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "seats": 169,
+      "sold": 0,
+      "reserved": 15,
+      "available": 154,
+      "gross": 3250,
+      "occupancy_percent": 8.88
     },
     {
       "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
@@ -94,6 +124,36 @@
       "occupancy_percent": 28.33
     },
     {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "273658:bamel-cinemas",
+      "venue": "bamel-cinemas",
+      "theatre": "Bamel Cinemas - Audi 1",
+      "date": "2026-12-16",
+      "time": "10:15",
+      "seats": 137,
+      "sold": 0,
+      "reserved": 0,
+      "available": 137,
+      "gross": 0,
+      "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
+      "movie_name": "Maatrubhumi: May War Rest in Peace",
+      "show_id": "shw_FJ9SlaQqVNZl5JeBeM3Fd1:big-movies-updated",
+      "venue": "big-movies-updated",
+      "theatre": "Big movies - Audi 3",
+      "date": "2026-12-16",
+      "time": "10:15",
+      "seats": 349,
+      "sold": 1,
+      "reserved": 25,
+      "available": 323,
+      "gross": 6500,
+      "occupancy_percent": 7.45
+    },
+    {
       "movie_id": "QfmNd5e2Xk7Ysy8WyoayKE",
       "movie_name": "Ramayana: Rise of Legend",
       "show_id": "208450:qfx-guna-cinema",
@@ -139,21 +199,6 @@
       "occupancy_percent": 0.0
     },
     {
-      "movie_id": "CvpQoijWN24eJFivFzCkRd",
-      "movie_name": "Eetha",
-      "show_id": "30647:ck-cinemas",
-      "venue": "ck-cinemas",
-      "theatre": "Ck Cinemas - Audi 1",
-      "date": "2026-12-16",
-      "time": "10:45",
-      "seats": 216,
-      "sold": 1,
-      "reserved": 0,
-      "available": 215,
-      "gross": 200,
-      "occupancy_percent": 0.46
-    },
-    {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
       "movie_name": "Sindure Jatra",
       "show_id": "6147:friends-cinemas-illam",
@@ -169,51 +214,6 @@
       "occupancy_percent": 0.0
     },
     {
-      "movie_id": "hBvfUJxpYkHSmVzsXLC9Cp",
-      "movie_name": "Everest: The Other Side",
-      "show_id": "150708:cdc-cinemas",
-      "venue": "cdc-cinemas",
-      "theatre": "CDC Cinemas - Cine Theatre",
-      "date": "2026-12-16",
-      "time": "10:00",
-      "seats": 169,
-      "sold": 0,
-      "reserved": 15,
-      "available": 154,
-      "gross": 3250,
-      "occupancy_percent": 8.88
-    },
-    {
-      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
-      "movie_name": "Maatrubhumi: May War Rest in Peace",
-      "show_id": "273658:bamel-cinemas",
-      "venue": "bamel-cinemas",
-      "theatre": "Bamel Cinemas - Audi 1",
-      "date": "2026-12-16",
-      "time": "10:15",
-      "seats": 137,
-      "sold": 0,
-      "reserved": 0,
-      "available": 137,
-      "gross": 0,
-      "occupancy_percent": 0.0
-    },
-    {
-      "movie_id": "AyZ6n5dbBRC6bQnHhTNV6U",
-      "movie_name": "Maatrubhumi: May War Rest in Peace",
-      "show_id": "shw_FJ9SlaQqVNZl5JeBeM3Fd1:big-movies-updated",
-      "venue": "big-movies-updated",
-      "theatre": "Big movies - Audi 3",
-      "date": "2026-12-16",
-      "time": "10:15",
-      "seats": 349,
-      "sold": 1,
-      "reserved": 25,
-      "available": 323,
-      "gross": 6500,
-      "occupancy_percent": 7.45
-    },
-    {
       "movie_id": "jJkHu2YN6raL9RNYyQisgR",
       "movie_name": "Tunnel 26",
       "show_id": "shw_kkxcCE4kBhV6CuwgnzeTus:big-movies-updated",
@@ -223,10 +223,10 @@
       "time": "09:45",
       "seats": 271,
       "sold": 2,
-      "reserved": 22,
-      "available": 247,
-      "gross": 6000,
-      "occupancy_percent": 8.86
+      "reserved": 21,
+      "available": 248,
+      "gross": 5750,
+      "occupancy_percent": 8.49
     }
   ]
 }
