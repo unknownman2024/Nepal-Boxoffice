@@ -2,20 +2,60 @@
   {
     "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
     "movie_name": "Dune: Part Three",
-    "total_shows": 6,
-    "seats": 1055,
-    "sold": 329,
-    "reserved": 10,
-    "available": 716,
+    "total_shows": 15,
+    "seats": 2727,
+    "sold": 1034,
+    "reserved": 12,
+    "available": 1681,
     "housefull": 0,
-    "fastfilling": 0,
+    "fastfilling": 4,
     "venues": [
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 263,
+        "sold": 158,
+        "reserved": 2,
+        "available": 103,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "bishwojyoti-cineplex",
+        "total_shows": 1,
+        "seats": 89,
+        "sold": 5,
+        "reserved": 0,
+        "available": 84,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "cdc-cinemas",
         "total_shows": 1,
         "seats": 169,
         "sold": 0,
         "reserved": 10,
+        "available": 159,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "friends-cinemas-bg-mall",
+        "total_shows": 1,
+        "seats": 180,
+        "sold": 0,
+        "reserved": 0,
+        "available": 180,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ini-bhairahawa-bhatbhateni",
+        "total_shows": 1,
+        "seats": 198,
+        "sold": 39,
+        "reserved": 0,
         "available": 159,
         "housefull": 0,
         "fastfilling": 0
@@ -51,6 +91,16 @@
         "fastfilling": 0
       },
       {
+        "venue": "qfx-bhaktapur",
+        "total_shows": 1,
+        "seats": 248,
+        "sold": 142,
+        "reserved": 0,
+        "available": 106,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
         "venue": "qfx-durbar",
         "total_shows": 1,
         "seats": 51,
@@ -62,11 +112,64 @@
       },
       {
         "venue": "qfx-guna-cinema",
-        "total_shows": 1,
-        "seats": 222,
-        "sold": 108,
+        "total_shows": 2,
+        "seats": 472,
+        "sold": 233,
         "reserved": 0,
-        "available": 114,
+        "available": 239,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-labim",
+        "total_shows": 1,
+        "seats": 182,
+        "sold": 104,
+        "reserved": 0,
+        "available": 78,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "qfx-one-stop-mall",
+        "total_shows": 1,
+        "seats": 133,
+        "sold": 94,
+        "reserved": 0,
+        "available": 39,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "qs-cinemas",
+        "total_shows": 1,
+        "seats": 129,
+        "sold": 38,
+        "reserved": 0,
+        "available": 91,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "CvpQoijWN24eJFivFzCkRd",
+    "movie_name": "Eetha",
+    "total_shows": 1,
+    "seats": 60,
+    "sold": 0,
+    "reserved": 16,
+    "available": 44,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 60,
+        "sold": 0,
+        "reserved": 16,
+        "available": 44,
         "housefull": 0,
         "fastfilling": 0
       }
