@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "mode": "boxoffice",
-  "lastUpdated": "10:15 PM, 17 December 2026",
+  "lastUpdated": "10:06 PM, 17 December 2026",
   "shows": [
     {
       "movie_id": "kDcC7xMqo5TwPabsQ7ijtn",
@@ -49,6 +49,36 @@
       "available": 75,
       "gross": 0,
       "occupancy_percent": 0.0
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "5cebbbf1-41cd-4d52-ba02-df4795bc1e87:ini-cinemas-nb-center",
+      "venue": "ini-cinemas-nb-center",
+      "theatre": "iNi NB Center - Audi - 2 DTS: X",
+      "date": "2026-12-18",
+      "time": "00:15",
+      "seats": 210,
+      "sold": 168,
+      "reserved": 2,
+      "available": 40,
+      "gross": 86700,
+      "occupancy_percent": 80.95
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "4eefea77-4d0c-45a6-8541-62549cc378fd:ini-cinemas-nb-center",
+      "venue": "ini-cinemas-nb-center",
+      "theatre": "iNi NB Center - Audi - 1 DTS: X",
+      "date": "2026-12-18",
+      "time": "00:30",
+      "seats": 177,
+      "sold": 78,
+      "reserved": 2,
+      "available": 97,
+      "gross": 40800,
+      "occupancy_percent": 45.2
     },
     {
       "movie_id": "PU7GnuitqBAp6FXkq647Bn",
@@ -6031,36 +6061,6 @@
       "available": 179,
       "gross": 2700,
       "occupancy_percent": 4.79
-    },
-    {
-      "movie_id": "diZuA84kaVpARivdEZhLz5",
-      "movie_name": "Avengers: Doomsday",
-      "show_id": "5cebbbf1-41cd-4d52-ba02-df4795bc1e87:ini-cinemas-nb-center",
-      "venue": "ini-cinemas-nb-center",
-      "theatre": "iNi NB Center - Audi - 2 DTS: X",
-      "date": "2026-12-18",
-      "time": "00:15",
-      "seats": 210,
-      "sold": 168,
-      "reserved": 2,
-      "available": 40,
-      "gross": 86700,
-      "occupancy_percent": 80.95
-    },
-    {
-      "movie_id": "diZuA84kaVpARivdEZhLz5",
-      "movie_name": "Avengers: Doomsday",
-      "show_id": "4eefea77-4d0c-45a6-8541-62549cc378fd:ini-cinemas-nb-center",
-      "venue": "ini-cinemas-nb-center",
-      "theatre": "iNi NB Center - Audi - 1 DTS: X",
-      "date": "2026-12-18",
-      "time": "00:30",
-      "seats": 177,
-      "sold": 78,
-      "reserved": 2,
-      "available": 97,
-      "gross": 40800,
-      "occupancy_percent": 45.2
     }
   ]
 }
