@@ -2,14 +2,44 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 2,
-    "seats": 341,
-    "sold": 201,
-    "reserved": 0,
-    "available": 140,
+    "total_shows": 6,
+    "seats": 1182,
+    "sold": 747,
+    "reserved": 42,
+    "available": 393,
     "housefull": 0,
-    "fastfilling": 2,
+    "fastfilling": 5,
     "venues": [
+      {
+        "venue": "chitwan-cineplex",
+        "total_shows": 1,
+        "seats": 219,
+        "sold": 195,
+        "reserved": 0,
+        "available": 24,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "fcube",
+        "total_shows": 2,
+        "seats": 408,
+        "sold": 280,
+        "reserved": 38,
+        "available": 90,
+        "housefull": 0,
+        "fastfilling": 2
+      },
+      {
+        "venue": "friends-cinemas",
+        "total_shows": 1,
+        "seats": 214,
+        "sold": 71,
+        "reserved": 4,
+        "available": 139,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "ini-cinemas-nb-center",
         "total_shows": 1,
