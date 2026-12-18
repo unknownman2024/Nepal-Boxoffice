@@ -2,14 +2,54 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 1,
-    "seats": 164,
-    "sold": 56,
-    "reserved": 0,
-    "available": 108,
+    "total_shows": 6,
+    "seats": 1163,
+    "sold": 615,
+    "reserved": 34,
+    "available": 514,
     "housefull": 0,
-    "fastfilling": 0,
+    "fastfilling": 4,
     "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 169,
+        "sold": 23,
+        "reserved": 2,
+        "available": 144,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "chitwan-cineplex",
+        "total_shows": 1,
+        "seats": 219,
+        "sold": 162,
+        "reserved": 0,
+        "available": 57,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "fcube",
+        "total_shows": 2,
+        "seats": 408,
+        "sold": 227,
+        "reserved": 32,
+        "available": 149,
+        "housefull": 0,
+        "fastfilling": 2
+      },
+      {
+        "venue": "one-cinemas-new-baneshwor",
+        "total_shows": 1,
+        "seats": 203,
+        "sold": 147,
+        "reserved": 0,
+        "available": 56,
+        "housefull": 0,
+        "fastfilling": 1
+      },
       {
         "venue": "ranjana-cineplex",
         "total_shows": 1,

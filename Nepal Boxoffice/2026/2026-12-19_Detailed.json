@@ -1,8 +1,25 @@
 {
   "date": "2026-12-19",
   "mode": "boxoffice",
-  "lastUpdated": "01:16 AM, 19 December 2026",
+  "lastUpdated": "02:16 AM, 19 December 2026",
   "shows": [
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "6252:friends-cinemas",
+      "venue": "friends-cinemas",
+      "theatre": null,
+      "date": "2026-12-19",
+      "time": null,
+      "seats": 0,
+      "sold": 0,
+      "reserved": 0,
+      "available": 0,
+      "gross": 0,
+      "occupancy_percent": 0,
+      "error": "Invalid JSON from https://khalti.com/api/v5/movie-info/get-show-info/: Expecting value: line 1 column 1 (char 0)",
+      "skipped": true
+    },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
       "movie_name": "Avengers: Doomsday",
@@ -17,6 +34,81 @@
       "available": 108,
       "gross": 14000,
       "occupancy_percent": 34.15
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "150738:cdc-cinemas",
+      "venue": "cdc-cinemas",
+      "theatre": "CDC Cinemas - Cine Theatre",
+      "date": "2026-12-19",
+      "time": "05:00",
+      "seats": 169,
+      "sold": 23,
+      "reserved": 2,
+      "available": 144,
+      "gross": 6950,
+      "occupancy_percent": 14.79
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "78310:fcube",
+      "venue": "fcube",
+      "theatre": "FCube Cinemas - Cube 1",
+      "date": "2026-12-19",
+      "time": "05:00",
+      "seats": 210,
+      "sold": 105,
+      "reserved": 16,
+      "available": 89,
+      "gross": 38720,
+      "occupancy_percent": 57.62
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "78311:fcube",
+      "venue": "fcube",
+      "theatre": "FCube Cinemas - Cube 2",
+      "date": "2026-12-19",
+      "time": "05:30",
+      "seats": 198,
+      "sold": 122,
+      "reserved": 16,
+      "available": 60,
+      "gross": 44160,
+      "occupancy_percent": 69.7
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "32026:one-cinemas-new-baneshwor",
+      "venue": "one-cinemas-new-baneshwor",
+      "theatre": "One Cinemas New Baneshwor - Audi 2",
+      "date": "2026-12-19",
+      "time": "05:45",
+      "seats": 203,
+      "sold": 147,
+      "reserved": 0,
+      "available": 56,
+      "gross": 44100,
+      "occupancy_percent": 72.41
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "208943:chitwan-cineplex",
+      "venue": "chitwan-cineplex",
+      "theatre": "QFX Cinemas CG Mall - SCREEN 1",
+      "date": "2026-12-19",
+      "time": "05:45",
+      "seats": 219,
+      "sold": 162,
+      "reserved": 0,
+      "available": 57,
+      "gross": 37260,
+      "occupancy_percent": 73.97
     }
   ]
 }
