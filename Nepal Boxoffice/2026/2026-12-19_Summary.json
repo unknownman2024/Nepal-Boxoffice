@@ -48,21 +48,31 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 375,
+    "total_shows": 383,
     "seats": 76782,
-    "sold": 45113,
-    "reserved": 1438,
-    "available": 30231,
+    "sold": 45119,
+    "reserved": 1436,
+    "available": 30227,
     "housefull": 31,
     "fastfilling": 232,
     "venues": [
       {
+        "venue": "Unknown",
+        "total_shows": 8,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "big-movies-updated",
         "total_shows": 17,
         "seats": 5105,
-        "sold": 2639,
+        "sold": 2640,
         "reserved": 108,
-        "available": 2358,
+        "available": 2357,
         "housefull": 0,
         "fastfilling": 10
       },
@@ -110,9 +120,9 @@
         "venue": "chitwan-cineplex",
         "total_shows": 8,
         "seats": 1676,
-        "sold": 1094,
-        "reserved": 23,
-        "available": 559,
+        "sold": 1099,
+        "reserved": 20,
+        "available": 557,
         "housefull": 0,
         "fastfilling": 6
       },
@@ -431,8 +441,8 @@
         "total_shows": 5,
         "seats": 670,
         "sold": 621,
-        "reserved": 1,
-        "available": 48,
+        "reserved": 2,
+        "available": 47,
         "housefull": 3,
         "fastfilling": 2
       },
@@ -551,7 +561,7 @@
   {
     "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
     "movie_name": "Avengers: Doomsday - Hindi",
-    "total_shows": 113,
+    "total_shows": 114,
     "seats": 21424,
     "sold": 12012,
     "reserved": 577,
@@ -559,6 +569,16 @@
     "housefull": 18,
     "fastfilling": 54,
     "venues": [
+      {
+        "venue": "Unknown",
+        "total_shows": 1,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "birat-cine",
         "total_shows": 2,
