@@ -2,14 +2,24 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 3,
-    "seats": 636,
-    "sold": 168,
-    "reserved": 2,
-    "available": 466,
+    "total_shows": 9,
+    "seats": 1686,
+    "sold": 714,
+    "reserved": 15,
+    "available": 957,
     "housefull": 0,
-    "fastfilling": 0,
+    "fastfilling": 3,
     "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 2,
+        "seats": 229,
+        "sold": 6,
+        "reserved": 12,
+        "available": 211,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "chitwan-cineplex",
         "total_shows": 1,
@@ -31,6 +41,26 @@
         "fastfilling": 0
       },
       {
+        "venue": "ini-cinemas-nb-center",
+        "total_shows": 1,
+        "seats": 210,
+        "sold": 154,
+        "reserved": 1,
+        "available": 55,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "ini-qbox-butwal",
+        "total_shows": 1,
+        "seats": 196,
+        "sold": 95,
+        "reserved": 0,
+        "available": 101,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "one-cinemas-new-baneshwor",
         "total_shows": 1,
         "seats": 203,
@@ -39,6 +69,26 @@
         "available": 140,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 250,
+        "sold": 174,
+        "reserved": 0,
+        "available": 76,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "qfx-square-mall",
+        "total_shows": 1,
+        "seats": 165,
+        "sold": 117,
+        "reserved": 0,
+        "available": 48,
+        "housefull": 0,
+        "fastfilling": 1
       }
     ]
   }
