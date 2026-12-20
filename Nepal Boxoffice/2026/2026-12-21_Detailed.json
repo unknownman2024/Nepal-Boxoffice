@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "mode": "boxoffice",
-  "lastUpdated": "04:16 AM, 21 December 2026",
+  "lastUpdated": "04:41 AM, 21 December 2026",
   "shows": [
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -327,8 +327,8 @@
       "date": "2026-12-21",
       "time": "07:30",
       "seats": 519,
-      "sold": 209,
-      "reserved": 1,
+      "sold": 210,
+      "reserved": 0,
       "available": 309,
       "gross": 56300,
       "occupancy_percent": 40.46
@@ -417,11 +417,11 @@
       "date": "2026-12-21",
       "time": "08:00",
       "seats": 271,
-      "sold": 25,
+      "sold": 27,
       "reserved": 21,
-      "available": 225,
-      "gross": 15180,
-      "occupancy_percent": 16.97
+      "available": 223,
+      "gross": 15840,
+      "occupancy_percent": 17.71
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -542,6 +542,51 @@
       "available": 118,
       "gross": 2445,
       "occupancy_percent": 11.28
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "15377:infinity-movies",
+      "venue": "infinity-movies",
+      "theatre": "Infinity Movies - Audi 1",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "seats": 181,
+      "sold": 2,
+      "reserved": 0,
+      "available": 179,
+      "gross": 400,
+      "occupancy_percent": 1.1
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "209658:qfx-square-mall",
+      "venue": "qfx-square-mall",
+      "theatre": "QFX City Square Mall - Audi 1",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "seats": 177,
+      "sold": 41,
+      "reserved": 0,
+      "available": 136,
+      "gross": 10445,
+      "occupancy_percent": 23.16
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "26b22a3f-91a6-400d-966b-f0bfae746049:ini-bhairahawa-bhatbhateni",
+      "venue": "ini-bhairahawa-bhatbhateni",
+      "theatre": "iNi BBSM Bhairahawa - Audi - 2",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "seats": 198,
+      "sold": 23,
+      "reserved": 0,
+      "available": 175,
+      "gross": 4945,
+      "occupancy_percent": 11.62
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -754,6 +799,21 @@
       "available": 84,
       "gross": 825,
       "occupancy_percent": 5.62
+    },
+    {
+      "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
+      "movie_name": "Dune: Part Three",
+      "show_id": "209578:qfx-chhaya",
+      "venue": "qfx-chhaya",
+      "theatre": "QFX Chhaya - AUDI 03",
+      "date": "2026-12-21",
+      "time": "08:15",
+      "seats": 110,
+      "sold": 11,
+      "reserved": 0,
+      "available": 99,
+      "gross": 2145,
+      "occupancy_percent": 10.0
     },
     {
       "movie_id": "S9ovFg9p57NZ8pr2podzFx",
