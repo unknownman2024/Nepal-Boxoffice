@@ -3,13 +3,23 @@
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
     "total_shows": 46,
-    "seats": 9361,
-    "sold": 1922,
+    "seats": 8955,
+    "sold": 1872,
     "reserved": 76,
-    "available": 7363,
+    "available": 7007,
     "housefull": 0,
     "fastfilling": 6,
     "venues": [
+      {
+        "venue": "Unknown",
+        "total_shows": 2,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "big-movies-updated",
         "total_shows": 2,
@@ -74,9 +84,9 @@
         "venue": "friends-cinemas",
         "total_shows": 1,
         "seats": 214,
-        "sold": 26,
+        "sold": 27,
         "reserved": 7,
-        "available": 181,
+        "available": 180,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -112,11 +122,11 @@
       },
       {
         "venue": "ini-cinemas-nb-center",
-        "total_shows": 2,
-        "seats": 420,
-        "sold": 19,
+        "total_shows": 1,
+        "seats": 210,
+        "sold": 2,
         "reserved": 0,
-        "available": 401,
+        "available": 208,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -132,11 +142,11 @@
       },
       {
         "venue": "ini-qbox-butwal",
-        "total_shows": 2,
-        "seats": 392,
-        "sold": 34,
+        "total_shows": 1,
+        "seats": 196,
+        "sold": 0,
         "reserved": 0,
-        "available": 358,
+        "available": 196,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -195,8 +205,8 @@
         "total_shows": 2,
         "seats": 455,
         "sold": 328,
-        "reserved": 2,
-        "available": 125,
+        "reserved": 3,
+        "available": 124,
         "housefull": 0,
         "fastfilling": 2
       },
@@ -315,8 +325,8 @@
         "total_shows": 1,
         "seats": 251,
         "sold": 17,
-        "reserved": 1,
-        "available": 233,
+        "reserved": 0,
+        "available": 234,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -325,7 +335,7 @@
   {
     "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
     "movie_name": "Avengers: Doomsday - Hindi",
-    "total_shows": 10,
+    "total_shows": 11,
     "seats": 1735,
     "sold": 233,
     "reserved": 0,
@@ -333,6 +343,16 @@
     "housefull": 0,
     "fastfilling": 1,
     "venues": [
+      {
+        "venue": "Unknown",
+        "total_shows": 1,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "chitwan-cineplex",
         "total_shows": 1,
