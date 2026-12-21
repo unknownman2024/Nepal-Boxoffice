@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
   "mode": "advance",
-  "lastUpdated": "11:17 PM, 21 December 2026",
+  "lastUpdated": "11:34 PM, 21 December 2026",
   "shows": [
     {
       "movie_id": "7D9kTNJL2ANba6mNUCGnGH",
@@ -83,21 +83,6 @@
       "occupancy_percent": 0,
       "error": "HTTP 429",
       "skipped": true
-    },
-    {
-      "movie_id": "diZuA84kaVpARivdEZhLz5",
-      "movie_name": "Avengers: Doomsday",
-      "show_id": "209803:qfx-square-mall",
-      "venue": "qfx-square-mall",
-      "theatre": "QFX City Square Mall - Audi 2",
-      "date": "2026-12-22T10:15:00+05:45",
-      "time": "",
-      "seats": 165,
-      "sold": 4,
-      "reserved": 0,
-      "available": 161,
-      "gross": 1520,
-      "occupancy_percent": 2.42
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -274,10 +259,10 @@
       "time": "07:30",
       "seats": 208,
       "sold": 24,
-      "reserved": 1,
-      "available": 183,
-      "gross": 7500,
-      "occupancy_percent": 12.02
+      "reserved": 0,
+      "available": 184,
+      "gross": 7200,
+      "occupancy_percent": 11.54
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -304,10 +289,10 @@
       "time": "07:30",
       "seats": 519,
       "sold": 51,
-      "reserved": 0,
-      "available": 468,
-      "gross": 17430,
-      "occupancy_percent": 9.83
+      "reserved": 1,
+      "available": 467,
+      "gross": 17760,
+      "occupancy_percent": 10.02
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -318,11 +303,11 @@
       "date": "2026-12-22",
       "time": "07:30",
       "seats": 182,
-      "sold": 94,
-      "reserved": 0,
-      "available": 88,
-      "gross": 25850,
-      "occupancy_percent": 51.65
+      "sold": 95,
+      "reserved": 1,
+      "available": 86,
+      "gross": 26400,
+      "occupancy_percent": 52.75
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -394,10 +379,10 @@
       "time": "08:00",
       "seats": 192,
       "sold": 3,
-      "reserved": 0,
-      "available": 189,
-      "gross": 600,
-      "occupancy_percent": 1.56
+      "reserved": 4,
+      "available": 185,
+      "gross": 1400,
+      "occupancy_percent": 3.65
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -513,11 +498,11 @@
       "date": "2026-12-22",
       "time": "08:30",
       "seats": 180,
-      "sold": 0,
+      "sold": 2,
       "reserved": 0,
-      "available": 180,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "available": 178,
+      "gross": 500,
+      "occupancy_percent": 1.11
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -544,10 +529,10 @@
       "time": "08:30",
       "seats": 203,
       "sold": 10,
-      "reserved": 1,
-      "available": 192,
-      "gross": 3300,
-      "occupancy_percent": 5.42
+      "reserved": 0,
+      "available": 193,
+      "gross": 3000,
+      "occupancy_percent": 4.93
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -558,11 +543,11 @@
       "date": "2026-12-22",
       "time": "08:30",
       "seats": 180,
-      "sold": 86,
+      "sold": 88,
       "reserved": 0,
-      "available": 94,
-      "gross": 23650,
-      "occupancy_percent": 47.78
+      "available": 92,
+      "gross": 24200,
+      "occupancy_percent": 48.89
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -694,10 +679,10 @@
       "time": "09:45",
       "seats": 214,
       "sold": 11,
-      "reserved": 0,
-      "available": 203,
-      "gross": 2640,
-      "occupancy_percent": 5.14
+      "reserved": 1,
+      "available": 202,
+      "gross": 2880,
+      "occupancy_percent": 5.61
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -758,6 +743,21 @@
       "available": 203,
       "gross": 3000,
       "occupancy_percent": 1.93
+    },
+    {
+      "movie_id": "diZuA84kaVpARivdEZhLz5",
+      "movie_name": "Avengers: Doomsday",
+      "show_id": "209803:qfx-square-mall",
+      "venue": "qfx-square-mall",
+      "theatre": "QFX City Square Mall - Audi 2",
+      "date": "2026-12-22",
+      "time": "10:15",
+      "seats": 165,
+      "sold": 4,
+      "reserved": 0,
+      "available": 161,
+      "gross": 1520,
+      "occupancy_percent": 2.42
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -889,10 +889,10 @@
       "time": "11:00",
       "seats": 216,
       "sold": 0,
-      "reserved": 0,
-      "available": 216,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "reserved": 1,
+      "available": 215,
+      "gross": 380,
+      "occupancy_percent": 0.46
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -949,10 +949,10 @@
       "time": "11:00",
       "seats": 248,
       "sold": 8,
-      "reserved": 18,
-      "available": 222,
-      "gross": 14220,
-      "occupancy_percent": 10.48
+      "reserved": 19,
+      "available": 221,
+      "gross": 14730,
+      "occupancy_percent": 10.89
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -1129,10 +1129,10 @@
       "time": "11:30",
       "seats": 349,
       "sold": 3,
-      "reserved": 25,
-      "available": 321,
-      "gross": 13440,
-      "occupancy_percent": 8.02
+      "reserved": 26,
+      "available": 320,
+      "gross": 13920,
+      "occupancy_percent": 8.31
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -1654,10 +1654,10 @@
       "time": "13:45",
       "seats": 53,
       "sold": 13,
-      "reserved": 2,
-      "available": 38,
-      "gross": 21000,
-      "occupancy_percent": 28.3
+      "reserved": 0,
+      "available": 40,
+      "gross": 18200,
+      "occupancy_percent": 24.53
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -1714,10 +1714,10 @@
       "time": "14:00",
       "seats": 182,
       "sold": 50,
-      "reserved": 4,
-      "available": 128,
-      "gross": 29700,
-      "occupancy_percent": 29.67
+      "reserved": 0,
+      "available": 132,
+      "gross": 27500,
+      "occupancy_percent": 27.47
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -1879,10 +1879,10 @@
       "time": "14:15",
       "seats": 198,
       "sold": 2,
-      "reserved": 0,
-      "available": 196,
-      "gross": 600,
-      "occupancy_percent": 1.01
+      "reserved": 1,
+      "available": 195,
+      "gross": 900,
+      "occupancy_percent": 1.52
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -1999,10 +1999,10 @@
       "time": "14:30",
       "seats": 519,
       "sold": 54,
-      "reserved": 2,
-      "available": 463,
-      "gross": 24260,
-      "occupancy_percent": 10.79
+      "reserved": 0,
+      "available": 465,
+      "gross": 23240,
+      "occupancy_percent": 10.4
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -2104,10 +2104,10 @@
       "time": "14:45",
       "seats": 230,
       "sold": 0,
-      "reserved": 7,
-      "available": 223,
-      "gross": 3945,
-      "occupancy_percent": 3.04
+      "reserved": 6,
+      "available": 224,
+      "gross": 3570,
+      "occupancy_percent": 2.61
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -2599,10 +2599,10 @@
       "time": "17:15",
       "seats": 189,
       "sold": 9,
-      "reserved": 0,
-      "available": 180,
-      "gross": 4515,
-      "occupancy_percent": 4.76
+      "reserved": 1,
+      "available": 179,
+      "gross": 5080,
+      "occupancy_percent": 5.29
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -2719,10 +2719,10 @@
       "time": "17:30",
       "seats": 349,
       "sold": 0,
-      "reserved": 25,
-      "available": 324,
-      "gross": 12000,
-      "occupancy_percent": 7.16
+      "reserved": 26,
+      "available": 323,
+      "gross": 12480,
+      "occupancy_percent": 7.45
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -3034,10 +3034,10 @@
       "time": "18:30",
       "seats": 263,
       "sold": 3,
-      "reserved": 25,
-      "available": 235,
-      "gross": 11200,
-      "occupancy_percent": 10.65
+      "reserved": 26,
+      "available": 234,
+      "gross": 11600,
+      "occupancy_percent": 11.03
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -3438,11 +3438,11 @@
       "date": "2026-12-22",
       "time": "20:15",
       "seats": 203,
-      "sold": 19,
+      "sold": 21,
       "reserved": 0,
-      "available": 184,
-      "gross": 5700,
-      "occupancy_percent": 9.36
+      "available": 182,
+      "gross": 6300,
+      "occupancy_percent": 10.34
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -3529,10 +3529,10 @@
       "time": "20:30",
       "seats": 172,
       "sold": 51,
-      "reserved": 8,
-      "available": 113,
-      "gross": 14750,
-      "occupancy_percent": 34.3
+      "reserved": 11,
+      "available": 110,
+      "gross": 15500,
+      "occupancy_percent": 36.05
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -3663,11 +3663,11 @@
       "date": "2026-12-22",
       "time": "20:45",
       "seats": 214,
-      "sold": 65,
+      "sold": 67,
       "reserved": 6,
-      "available": 143,
-      "gross": 17040,
-      "occupancy_percent": 33.18
+      "available": 141,
+      "gross": 17520,
+      "occupancy_percent": 34.11
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -3678,11 +3678,11 @@
       "date": "2026-12-22",
       "time": "20:45",
       "seats": 150,
-      "sold": 3,
+      "sold": 5,
       "reserved": 15,
-      "available": 132,
-      "gross": 9900,
-      "occupancy_percent": 12.0
+      "available": 130,
+      "gross": 11000,
+      "occupancy_percent": 13.33
     },
     {
       "movie_id": "diZuA84kaVpARivdEZhLz5",
@@ -4098,10 +4098,10 @@
       "time": "07:45",
       "seats": 98,
       "sold": 44,
-      "reserved": 3,
-      "available": 51,
-      "gross": 14100,
-      "occupancy_percent": 47.96
+      "reserved": 0,
+      "available": 54,
+      "gross": 13200,
+      "occupancy_percent": 44.9
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -4127,11 +4127,11 @@
       "date": "2026-12-22",
       "time": "07:45",
       "seats": 177,
-      "sold": 14,
+      "sold": 16,
       "reserved": 0,
-      "available": 163,
-      "gross": 4200,
-      "occupancy_percent": 7.91
+      "available": 161,
+      "gross": 4800,
+      "occupancy_percent": 9.04
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -4158,10 +4158,10 @@
       "time": "09:15",
       "seats": 217,
       "sold": 7,
-      "reserved": 0,
-      "available": 210,
-      "gross": 2100,
-      "occupancy_percent": 3.23
+      "reserved": 1,
+      "available": 209,
+      "gross": 2400,
+      "occupancy_percent": 3.69
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -4383,10 +4383,10 @@
       "time": "12:00",
       "seats": 230,
       "sold": 20,
-      "reserved": 6,
-      "available": 204,
-      "gross": 11510,
-      "occupancy_percent": 11.3
+      "reserved": 7,
+      "available": 203,
+      "gross": 11885,
+      "occupancy_percent": 11.74
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -4443,10 +4443,10 @@
       "time": "12:30",
       "seats": 217,
       "sold": 20,
-      "reserved": 0,
-      "available": 197,
-      "gross": 6000,
-      "occupancy_percent": 9.22
+      "reserved": 1,
+      "available": 196,
+      "gross": 6300,
+      "occupancy_percent": 9.68
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -4743,10 +4743,10 @@
       "time": "15:00",
       "seats": 217,
       "sold": 2,
-      "reserved": 1,
-      "available": 214,
-      "gross": 600,
-      "occupancy_percent": 1.38
+      "reserved": 0,
+      "available": 215,
+      "gross": 400,
+      "occupancy_percent": 0.92
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -5118,10 +5118,10 @@
       "time": "18:00",
       "seats": 214,
       "sold": 22,
-      "reserved": 8,
-      "available": 184,
-      "gross": 7200,
-      "occupancy_percent": 14.02
+      "reserved": 9,
+      "available": 183,
+      "gross": 7440,
+      "occupancy_percent": 14.49
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -5178,10 +5178,10 @@
       "time": "18:30",
       "seats": 217,
       "sold": 86,
-      "reserved": 0,
-      "available": 131,
-      "gross": 25800,
-      "occupancy_percent": 39.63
+      "reserved": 3,
+      "available": 128,
+      "gross": 27250,
+      "occupancy_percent": 41.01
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -5208,10 +5208,10 @@
       "time": "19:00",
       "seats": 268,
       "sold": 0,
-      "reserved": 0,
-      "available": 268,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "reserved": 1,
+      "available": 267,
+      "gross": 320,
+      "occupancy_percent": 0.37
     },
     {
       "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
@@ -5643,10 +5643,10 @@
       "time": "17:00",
       "seats": 192,
       "sold": 4,
-      "reserved": 0,
-      "available": 188,
-      "gross": 800,
-      "occupancy_percent": 2.08
+      "reserved": 2,
+      "available": 186,
+      "gross": 1200,
+      "occupancy_percent": 3.12
     },
     {
       "movie_id": "JvBkzC6DEAPfPUzMjzku8t",
@@ -5718,10 +5718,10 @@
       "time": "15:00",
       "seats": 309,
       "sold": 0,
-      "reserved": 0,
-      "available": 309,
-      "gross": 0,
-      "occupancy_percent": 0.0
+      "reserved": 2,
+      "available": 307,
+      "gross": 300,
+      "occupancy_percent": 0.65
     },
     {
       "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
@@ -5765,10 +5765,10 @@
       "time": "07:30",
       "seats": 139,
       "sold": 7,
-      "reserved": 1,
-      "available": 131,
-      "gross": 2000,
-      "occupancy_percent": 5.76
+      "reserved": 0,
+      "available": 132,
+      "gross": 1750,
+      "occupancy_percent": 5.04
     },
     {
       "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
@@ -6109,8 +6109,8 @@
       "date": "2026-12-22",
       "time": "13:30",
       "seats": 129,
-      "sold": 18,
-      "reserved": 2,
+      "sold": 20,
+      "reserved": 0,
       "available": 109,
       "gross": 5700,
       "occupancy_percent": 15.5
@@ -6605,10 +6605,10 @@
       "time": "11:00",
       "seats": 44,
       "sold": 0,
-      "reserved": 3,
-      "available": 41,
-      "gross": 750,
-      "occupancy_percent": 6.82
+      "reserved": 0,
+      "available": 44,
+      "gross": 0,
+      "occupancy_percent": 0.0
     },
     {
       "movie_id": "nxQYftS8PtZ9QhPf727V9Y",
