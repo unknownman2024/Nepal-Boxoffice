@@ -48,14 +48,24 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 284,
+    "total_shows": 288,
     "seats": 57588,
     "sold": 8425,
-    "reserved": 631,
-    "available": 48532,
+    "reserved": 628,
+    "available": 48535,
     "housefull": 0,
     "fastfilling": 24,
     "venues": [
+      {
+        "venue": "Unknown",
+        "total_shows": 3,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "big-movies-updated",
         "total_shows": 12,
@@ -91,8 +101,8 @@
         "total_shows": 10,
         "seats": 1363,
         "sold": 39,
-        "reserved": 59,
-        "available": 1265,
+        "reserved": 58,
+        "available": 1266,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -481,8 +491,8 @@
         "total_shows": 10,
         "seats": 1360,
         "sold": 520,
-        "reserved": 20,
-        "available": 820,
+        "reserved": 18,
+        "available": 822,
         "housefull": 0,
         "fastfilling": 3
       },
@@ -518,7 +528,7 @@
       },
       {
         "venue": "ranjana-cineplex",
-        "total_shows": 6,
+        "total_shows": 7,
         "seats": 1506,
         "sold": 139,
         "reserved": 6,
@@ -541,7 +551,7 @@
   {
     "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
     "movie_name": "Avengers: Doomsday - Hindi",
-    "total_shows": 96,
+    "total_shows": 100,
     "seats": 18744,
     "sold": 1892,
     "reserved": 300,
@@ -549,6 +559,16 @@
     "housefull": 0,
     "fastfilling": 5,
     "venues": [
+      {
+        "venue": "Unknown",
+        "total_shows": 4,
+        "seats": 0,
+        "sold": 0,
+        "reserved": 0,
+        "available": 0,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "birat-cine",
         "total_shows": 3,
