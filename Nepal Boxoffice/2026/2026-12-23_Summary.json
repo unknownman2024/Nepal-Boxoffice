@@ -2,13 +2,13 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 10,
-    "seats": 2111,
-    "sold": 292,
-    "reserved": 21,
-    "available": 1798,
+    "total_shows": 19,
+    "seats": 3703,
+    "sold": 464,
+    "reserved": 42,
+    "available": 3197,
     "housefull": 0,
-    "fastfilling": 0,
+    "fastfilling": 1,
     "venues": [
       {
         "venue": "big-movies-updated",
@@ -17,6 +17,46 @@
         "sold": 29,
         "reserved": 21,
         "available": 221,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 60,
+        "sold": 0,
+        "reserved": 10,
+        "available": 50,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "elite-cinemas",
+        "total_shows": 1,
+        "seats": 214,
+        "sold": 0,
+        "reserved": 10,
+        "available": 204,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "friends-cinemas-bg-mall",
+        "total_shows": 2,
+        "seats": 372,
+        "sold": 14,
+        "reserved": 0,
+        "available": 358,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-kalimati",
+        "total_shows": 1,
+        "seats": 151,
+        "sold": 23,
+        "reserved": 0,
+        "available": 128,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -45,8 +85,8 @@
         "total_shows": 1,
         "seats": 176,
         "sold": 9,
-        "reserved": 0,
-        "available": 167,
+        "reserved": 1,
+        "available": 166,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -71,14 +111,24 @@
         "fastfilling": 0
       },
       {
-        "venue": "qfx-labim",
+        "venue": "qfx-guna-cinema",
         "total_shows": 1,
-        "seats": 182,
-        "sold": 90,
+        "seats": 256,
+        "sold": 22,
         "reserved": 0,
-        "available": 92,
+        "available": 234,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "qfx-labim",
+        "total_shows": 2,
+        "seats": 362,
+        "sold": 190,
+        "reserved": 0,
+        "available": 172,
+        "housefull": 0,
+        "fastfilling": 1
       },
       {
         "venue": "qfx-one-stop-mall",
@@ -92,11 +142,21 @@
       },
       {
         "venue": "qfx-square-mall",
-        "total_shows": 1,
-        "seats": 165,
-        "sold": 4,
+        "total_shows": 2,
+        "seats": 342,
+        "sold": 12,
         "reserved": 0,
-        "available": 161,
+        "available": 330,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qs-cinemas",
+        "total_shows": 1,
+        "seats": 182,
+        "sold": 5,
+        "reserved": 0,
+        "available": 177,
         "housefull": 0,
         "fastfilling": 0
       }
@@ -105,11 +165,11 @@
   {
     "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
     "movie_name": "Avengers: Doomsday - Hindi",
-    "total_shows": 1,
-    "seats": 98,
-    "sold": 12,
+    "total_shows": 2,
+    "seats": 262,
+    "sold": 20,
     "reserved": 0,
-    "available": 86,
+    "available": 242,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
@@ -122,20 +182,90 @@
         "available": 86,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "ranjana-cineplex",
+        "total_shows": 1,
+        "seats": 164,
+        "sold": 8,
+        "reserved": 0,
+        "available": 156,
+        "housefull": 0,
+        "fastfilling": 0
       }
     ]
   },
   {
     "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
     "movie_name": "Dune: Part Three",
-    "total_shows": 2,
-    "seats": 268,
-    "sold": 16,
-    "reserved": 0,
-    "available": 252,
+    "total_shows": 8,
+    "seats": 1552,
+    "sold": 151,
+    "reserved": 30,
+    "available": 1371,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "big-movies-updated",
+        "total_shows": 1,
+        "seats": 263,
+        "sold": 12,
+        "reserved": 25,
+        "available": 226,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-bhaktapur",
+        "total_shows": 1,
+        "seats": 247,
+        "sold": 24,
+        "reserved": 0,
+        "available": 223,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-chhaya",
+        "total_shows": 1,
+        "seats": 110,
+        "sold": 14,
+        "reserved": 0,
+        "available": 96,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-civil",
+        "total_shows": 1,
+        "seats": 259,
+        "sold": 7,
+        "reserved": 0,
+        "available": 252,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 222,
+        "sold": 10,
+        "reserved": 0,
+        "available": 212,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "qfx-labim",
+        "total_shows": 1,
+        "seats": 183,
+        "sold": 68,
+        "reserved": 5,
+        "available": 110,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "qfx-square-mall",
         "total_shows": 1,
@@ -153,6 +283,29 @@
         "sold": 10,
         "reserved": 0,
         "available": 119,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  },
+  {
+    "movie_id": "S9ovFg9p57NZ8pr2podzFx",
+    "movie_name": "Sindure Jatra",
+    "total_shows": 1,
+    "seats": 44,
+    "sold": 6,
+    "reserved": 0,
+    "available": 38,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "qfx-guna-cinema",
+        "total_shows": 1,
+        "seats": 44,
+        "sold": 6,
+        "reserved": 0,
+        "available": 38,
         "housefull": 0,
         "fastfilling": 0
       }
