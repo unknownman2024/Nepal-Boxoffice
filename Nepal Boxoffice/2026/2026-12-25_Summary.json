@@ -2,13 +2,13 @@
   {
     "movie_id": "diZuA84kaVpARivdEZhLz5",
     "movie_name": "Avengers: Doomsday",
-    "total_shows": 14,
-    "seats": 2741,
-    "sold": 762,
+    "total_shows": 17,
+    "seats": 3273,
+    "sold": 974,
     "reserved": 37,
-    "available": 1942,
+    "available": 2262,
     "housefull": 0,
-    "fastfilling": 1,
+    "fastfilling": 3,
     "venues": [
       {
         "venue": "big-movies-updated",
@@ -41,12 +41,32 @@
         "fastfilling": 0
       },
       {
+        "venue": "dmax-cinemas",
+        "total_shows": 1,
+        "seats": 130,
+        "sold": 36,
+        "reserved": 0,
+        "available": 94,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "fcube",
         "total_shows": 1,
         "seats": 212,
         "sold": 9,
         "reserved": 27,
         "available": 176,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "infinity-movies",
+        "total_shows": 1,
+        "seats": 154,
+        "sold": 4,
+        "reserved": 0,
+        "available": 150,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -59,6 +79,16 @@
         "available": 328,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "qfx-bhaktapur",
+        "total_shows": 1,
+        "seats": 248,
+        "sold": 168,
+        "reserved": 0,
+        "available": 80,
+        "housefull": 0,
+        "fastfilling": 1
       },
       {
         "venue": "qfx-butwal",
@@ -114,11 +144,11 @@
         "venue": "qfx-labim",
         "total_shows": 1,
         "seats": 183,
-        "sold": 88,
+        "sold": 92,
         "reserved": 0,
-        "available": 95,
+        "available": 91,
         "housefull": 0,
-        "fastfilling": 0
+        "fastfilling": 1
       },
       {
         "venue": "qfx-one-stop-mall",
@@ -155,14 +185,54 @@
   {
     "movie_id": "9wxY84FMNU6pjAPjZJQGU4",
     "movie_name": "Avengers: Doomsday - Hindi",
-    "total_shows": 3,
-    "seats": 522,
-    "sold": 104,
-    "reserved": 0,
-    "available": 418,
+    "total_shows": 8,
+    "seats": 1342,
+    "sold": 254,
+    "reserved": 9,
+    "available": 1079,
     "housefull": 0,
     "fastfilling": 0,
     "venues": [
+      {
+        "venue": "elite-cinemas",
+        "total_shows": 1,
+        "seats": 214,
+        "sold": 6,
+        "reserved": 5,
+        "available": 203,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ini-cinemas-nb-center",
+        "total_shows": 1,
+        "seats": 177,
+        "sold": 37,
+        "reserved": 0,
+        "available": 140,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ini-qbox-butwal",
+        "total_shows": 1,
+        "seats": 196,
+        "sold": 49,
+        "reserved": 0,
+        "available": 147,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kirtipur-cineplex",
+        "total_shows": 1,
+        "seats": 101,
+        "sold": 0,
+        "reserved": 4,
+        "available": 97,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "qfx-bageshwori",
         "total_shows": 1,
@@ -192,17 +262,27 @@
         "available": 59,
         "housefull": 0,
         "fastfilling": 0
+      },
+      {
+        "venue": "qfx-skyline",
+        "total_shows": 1,
+        "seats": 132,
+        "sold": 58,
+        "reserved": 0,
+        "available": 74,
+        "housefull": 0,
+        "fastfilling": 0
       }
     ]
   },
   {
     "movie_id": "fLDzpcBm7dixy2DJKi2UEm",
     "movie_name": "Dune: Part Three",
-    "total_shows": 1,
-    "seats": 85,
-    "sold": 76,
+    "total_shows": 2,
+    "seats": 203,
+    "sold": 117,
     "reserved": 0,
-    "available": 9,
+    "available": 86,
     "housefull": 0,
     "fastfilling": 1,
     "venues": [
@@ -215,20 +295,60 @@
         "available": 9,
         "housefull": 0,
         "fastfilling": 1
+      },
+      {
+        "venue": "ranjana-cineplex",
+        "total_shows": 1,
+        "seats": 118,
+        "sold": 41,
+        "reserved": 0,
+        "available": 77,
+        "housefull": 0,
+        "fastfilling": 0
       }
     ]
   },
   {
     "movie_id": "6tgahZEgMGjnqHh48DxdWe",
     "movie_name": "Jumanji: Open World",
-    "total_shows": 7,
-    "seats": 1261,
-    "sold": 398,
+    "total_shows": 14,
+    "seats": 2310,
+    "sold": 541,
     "reserved": 9,
-    "available": 854,
+    "available": 1760,
     "housefull": 0,
-    "fastfilling": 2,
+    "fastfilling": 3,
     "venues": [
+      {
+        "venue": "bishwojyoti-cineplex",
+        "total_shows": 1,
+        "seats": 89,
+        "sold": 11,
+        "reserved": 0,
+        "available": 78,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "chitwan-cineplex",
+        "total_shows": 1,
+        "seats": 143,
+        "sold": 84,
+        "reserved": 0,
+        "available": 59,
+        "housefull": 0,
+        "fastfilling": 1
+      },
+      {
+        "venue": "cineroyale",
+        "total_shows": 1,
+        "seats": 126,
+        "sold": 2,
+        "reserved": 0,
+        "available": 124,
+        "housefull": 0,
+        "fastfilling": 0
+      },
       {
         "venue": "ck-cinemas",
         "total_shows": 1,
@@ -236,6 +356,46 @@
         "sold": 9,
         "reserved": 0,
         "available": 166,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "dmax-cinemas",
+        "total_shows": 1,
+        "seats": 204,
+        "sold": 6,
+        "reserved": 0,
+        "available": 198,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "friends-cinemas-bg-mall",
+        "total_shows": 1,
+        "seats": 180,
+        "sold": 0,
+        "reserved": 0,
+        "available": 180,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ini-lotse-ktm",
+        "total_shows": 1,
+        "seats": 240,
+        "sold": 17,
+        "reserved": 0,
+        "available": 223,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "one-cinemas-new-baneshwor",
+        "total_shows": 1,
+        "seats": 67,
+        "sold": 23,
+        "reserved": 0,
+        "available": 44,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -304,31 +464,41 @@
   {
     "movie_id": "Jmo6gf36U593Z6LLcowMpm",
     "movie_name": "King",
-    "total_shows": 38,
-    "seats": 8002,
-    "sold": 2586,
-    "reserved": 78,
-    "available": 5338,
+    "total_shows": 55,
+    "seats": 11240,
+    "sold": 3427,
+    "reserved": 120,
+    "available": 7693,
     "housefull": 1,
-    "fastfilling": 9,
+    "fastfilling": 13,
     "venues": [
       {
         "venue": "big-movies-updated",
         "total_shows": 2,
         "seats": 620,
         "sold": 234,
-        "reserved": 14,
-        "available": 372,
+        "reserved": 13,
+        "available": 373,
         "housefull": 0,
         "fastfilling": 1
+      },
+      {
+        "venue": "bishwojyoti-cineplex",
+        "total_shows": 1,
+        "seats": 201,
+        "sold": 26,
+        "reserved": 0,
+        "available": 175,
+        "housefull": 0,
+        "fastfilling": 0
       },
       {
         "venue": "cdc-cinemas",
         "total_shows": 1,
         "seats": 169,
         "sold": 0,
-        "reserved": 15,
-        "available": 154,
+        "reserved": 0,
+        "available": 169,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -336,9 +506,29 @@
         "venue": "chitwan-cineplex",
         "total_shows": 1,
         "seats": 219,
-        "sold": 37,
+        "sold": 38,
         "reserved": 0,
-        "available": 182,
+        "available": 181,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "cineroyale",
+        "total_shows": 2,
+        "seats": 434,
+        "sold": 39,
+        "reserved": 0,
+        "available": 395,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "city-cinema",
+        "total_shows": 1,
+        "seats": 189,
+        "sold": 47,
+        "reserved": 0,
+        "available": 142,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -349,6 +539,16 @@
         "sold": 47,
         "reserved": 0,
         "available": 169,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "elite-cinemas",
+        "total_shows": 1,
+        "seats": 143,
+        "sold": 24,
+        "reserved": 42,
+        "available": 77,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -383,6 +583,36 @@
         "fastfilling": 0
       },
       {
+        "venue": "friends-cinemas-bg-mall",
+        "total_shows": 1,
+        "seats": 192,
+        "sold": 8,
+        "reserved": 0,
+        "available": 184,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "infinity-movies",
+        "total_shows": 1,
+        "seats": 181,
+        "sold": 51,
+        "reserved": 0,
+        "available": 130,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "ini-bhairahawa-bhatbhateni",
+        "total_shows": 1,
+        "seats": 198,
+        "sold": 77,
+        "reserved": 0,
+        "available": 121,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "ini-cinemas-nb-center",
         "total_shows": 1,
         "seats": 210,
@@ -413,12 +643,42 @@
         "fastfilling": 0
       },
       {
+        "venue": "ini-simara",
+        "total_shows": 1,
+        "seats": 199,
+        "sold": 27,
+        "reserved": 0,
+        "available": 172,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
         "venue": "jai-nepal-cinema",
         "total_shows": 1,
         "seats": 306,
         "sold": 20,
         "reserved": 0,
         "available": 286,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kamal-binayak-cinemas",
+        "total_shows": 1,
+        "seats": 75,
+        "sold": 0,
+        "reserved": 0,
+        "available": 75,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "kawaswoti-cinemax",
+        "total_shows": 1,
+        "seats": 258,
+        "sold": 1,
+        "reserved": 0,
+        "available": 257,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -436,9 +696,9 @@
         "venue": "one-cinemas-kalimati",
         "total_shows": 2,
         "seats": 287,
-        "sold": 59,
-        "reserved": 0,
-        "available": 228,
+        "sold": 61,
+        "reserved": 1,
+        "available": 225,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -446,11 +706,21 @@
         "venue": "one-cinemas-new-baneshwor",
         "total_shows": 2,
         "seats": 411,
-        "sold": 203,
+        "sold": 204,
         "reserved": 0,
-        "available": 208,
+        "available": 207,
         "housefull": 0,
         "fastfilling": 1
+      },
+      {
+        "venue": "pathivara-cine-plaza",
+        "total_shows": 1,
+        "seats": 190,
+        "sold": 17,
+        "reserved": 0,
+        "available": 173,
+        "housefull": 0,
+        "fastfilling": 0
       },
       {
         "venue": "pokhara-cineplex",
@@ -534,21 +804,21 @@
       },
       {
         "venue": "qfx-guna-cinema",
-        "total_shows": 1,
-        "seats": 256,
-        "sold": 174,
+        "total_shows": 3,
+        "seats": 734,
+        "sold": 475,
         "reserved": 0,
-        "available": 82,
+        "available": 259,
         "housefull": 0,
-        "fastfilling": 1
+        "fastfilling": 3
       },
       {
         "venue": "qfx-jalma",
         "total_shows": 2,
         "seats": 503,
         "sold": 109,
-        "reserved": 0,
-        "available": 394,
+        "reserved": 2,
+        "available": 392,
         "housefull": 0,
         "fastfilling": 0
       },
@@ -557,8 +827,8 @@
         "total_shows": 2,
         "seats": 362,
         "sold": 187,
-        "reserved": 0,
-        "available": 175,
+        "reserved": 2,
+        "available": 173,
         "housefull": 0,
         "fastfilling": 1
       },
@@ -566,31 +836,31 @@
         "venue": "qfx-one-stop-mall",
         "total_shows": 1,
         "seats": 133,
-        "sold": 92,
+        "sold": 93,
         "reserved": 0,
-        "available": 41,
+        "available": 40,
         "housefull": 0,
         "fastfilling": 1
       },
       {
         "venue": "qfx-skyline",
-        "total_shows": 1,
-        "seats": 117,
-        "sold": 116,
+        "total_shows": 2,
+        "seats": 250,
+        "sold": 236,
         "reserved": 0,
-        "available": 1,
+        "available": 14,
         "housefull": 1,
-        "fastfilling": 0
+        "fastfilling": 1
       },
       {
         "venue": "qfx-square-mall",
-        "total_shows": 1,
-        "seats": 165,
-        "sold": 42,
-        "reserved": 2,
-        "available": 121,
+        "total_shows": 2,
+        "seats": 342,
+        "sold": 131,
+        "reserved": 3,
+        "available": 208,
         "housefull": 0,
-        "fastfilling": 0
+        "fastfilling": 1
       },
       {
         "venue": "qs-cinemas",
@@ -606,9 +876,19 @@
         "venue": "ranjana-cineplex",
         "total_shows": 2,
         "seats": 415,
-        "sold": 54,
+        "sold": 58,
         "reserved": 0,
-        "available": 361,
+        "available": 357,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "suvakamna-cinemas",
+        "total_shows": 1,
+        "seats": 190,
+        "sold": 5,
+        "reserved": 10,
+        "available": 175,
         "housefull": 0,
         "fastfilling": 0
       }
