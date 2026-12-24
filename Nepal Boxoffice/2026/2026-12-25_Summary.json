@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "movie_id": "Jmo6gf36U593Z6LLcowMpm",
+    "movie_name": "King",
+    "total_shows": 2,
+    "seats": 388,
+    "sold": 37,
+    "reserved": 15,
+    "available": 336,
+    "housefull": 0,
+    "fastfilling": 0,
+    "venues": [
+      {
+        "venue": "cdc-cinemas",
+        "total_shows": 1,
+        "seats": 169,
+        "sold": 0,
+        "reserved": 15,
+        "available": 154,
+        "housefull": 0,
+        "fastfilling": 0
+      },
+      {
+        "venue": "chitwan-cineplex",
+        "total_shows": 1,
+        "seats": 219,
+        "sold": 37,
+        "reserved": 0,
+        "available": 182,
+        "housefull": 0,
+        "fastfilling": 0
+      }
+    ]
+  }
+]
